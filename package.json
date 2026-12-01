@@ -1,0 +1,21 @@
+{
+  "name": "demo5-playwright",
+  "version": "1.0.0",
+  "description": "Cyberbnb Demo 5 Playwright capstone",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true
+}

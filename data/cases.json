@@ -1,0 +1,50 @@
+{
+  "destinations": [
+    {
+      "id": "SMK-01",
+      "shortcut": "Toàn bộ nhà",
+      "location": "Hồ Chí Minh",
+      "slug": "ho-chi-minh"
+    },
+    {
+      "id": "SMK-02",
+      "shortcut": "Chỗ ở độc đáo",
+      "location": "Nha Trang",
+      "slug": "nha-trang"
+    },
+    {
+      "id": "SMK-03",
+      "shortcut": "Trang trại và thiên nhiên",
+      "location": "Đà Lạt",
+      "slug": "da-lat"
+    },
+    {
+      "id": "SMK-04",
+      "shortcut": "Cho phép mang theo thú cưng",
+      "location": "Đà Nẵng",
+      "slug": "da-nang"
+    }
+  ],
+  "room": {
+    "path": "/room-detail/1",
+    "locationShortcut": "Toàn bộ nhà",
+    "title": "NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!",
+    "capacity": 3
+  },
+  "search": [
+    {
+      "id": "SRC-01",
+      "location": "Hồ Chí Minh",
+      "slug": "ho-chi-minh"
+    },
+    {
+      "id": "SRC-02",
+      "location": "Đà Nẵng",
+      "slug": "da-nang"
+    }
+  ],
+  "bookingDates": {
+    "checkInDay": 10,
+    "checkOutDay": 12
+  }
+}

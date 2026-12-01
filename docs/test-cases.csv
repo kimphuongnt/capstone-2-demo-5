@@ -1,0 +1,17 @@
+﻿ID,Chức năng,Loại test,Ưu tiên,Tiền điều kiện,Dữ liệu,Các bước,Kết quả mong đợi,Script
+SMK-01,Điều hướng,Smoke,Cao,Phiên khách,Toàn bộ nhà → Hồ Chí Minh,1. Mở trang chủ. 2. Bấm Toàn bộ nhà.,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,rooms.spec.ts
+SMK-02,Điều hướng,Smoke,Cao,Phiên khách,Chỗ ở độc đáo → Nha Trang,1. Mở trang chủ. 2. Bấm Chỗ ở độc đáo.,URL /rooms/nha-trang và có thẻ phòng tại Nha Trang.,rooms.spec.ts
+SMK-03,Điều hướng,Smoke,Cao,Phiên khách,Trang trại và thiên nhiên → Đà Lạt,1. Mở trang chủ. 2. Bấm Trang trại và thiên nhiên.,URL /rooms/da-lat và có thẻ phòng tại Đà Lạt.,rooms.spec.ts
+SMK-04,Điều hướng,Smoke,Cao,Phiên khách,Cho phép mang theo thú cưng → Đà Nẵng,1. Mở trang chủ. 2. Bấm Cho phép mang theo thú cưng.,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,rooms.spec.ts
+SRC-01,Tìm phòng,Happy path,Cao,Phiên khách,Hồ Chí Minh,1. Mở bộ chọn Địa điểm. 2. Chọn Hồ Chí Minh. 3. Bấm tìm kiếm.,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,rooms.spec.ts
+SRC-02,Tìm phòng,Happy path,Cao,Phiên khách,Đà Nẵng,1. Mở bộ chọn Địa điểm. 2. Chọn Đà Nẵng. 3. Bấm tìm kiếm.,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,rooms.spec.ts
+ROOM-01,Chi tiết phòng,Happy path,Cao,Phòng mẫu xuất hiện trong danh sách Hồ Chí Minh,NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,1. Mở danh sách Hồ Chí Minh. 2. Bấm phòng theo mã phòng 1 và tên.,"Mở /room-detail/1, thấy tên phòng tương ứng và nút Đặt phòng.",rooms.spec.ts
+BOOK-01,Số khách,Happy path,Cao,Mở chi tiết phòng mẫu,1 → 2 → 1 khách,1. Kiểm tra số khách mặc định. 2. Bấm +. 3. Bấm –.,"Số khách lần lượt là 1, 2 và 1.",booking.spec.ts
+BOOK-02,Đặt phòng,Validation UI,Cao,Mở chi tiết phòng mẫu trong phiên khách,Ngày và khách mặc định,1. Bấm Đặt phòng.,Hiển thị “Vui lòng đăng nhập để tiếp tục đặt phòng.”,booking.spec.ts
+BOOK-03,Số khách,Giá trị biên,Cao,Mở chi tiết phòng mẫu,1 khách,1. Xác nhận số khách bằng 1. 2. Bấm –.,Số khách giữ nguyên 1 và hiện cảnh báo tối thiểu.,booking.spec.ts
+BOOK-04,Lịch đặt phòng,Sanity,Trung bình,Mở chi tiết phòng mẫu,Trường Nhận phòng,1. Bấm Nhận phòng.,Hộp thoại lịch chọn ngày xuất hiện.,booking.spec.ts
+BOOK-05,Đặt phòng,Happy path E2E,Cao,Phiên test hợp lệ và bật tuỳ chọn tạo lượt đặt phòng,"Phòng 1, ngày mặc định, 1 khách",1. Bấm Đặt phòng. 2. Xem ngày và số khách. 3. Bấm Xác nhận.,"API trả thành công, request chứa đúng phòng, số khách và ngày trả sau ngày nhận. UI hiển thị thông báo thành công và đóng hộp thoại.",booking-write.spec.ts
+BOOK-06,Số khách,Giá trị biên,Cao,Mở chi tiết phòng mẫu,Sức chứa 3 khách,1. Tăng số khách lên 3. 2. Bấm + thêm một lần.,Số khách giữ nguyên 3.,booking.spec.ts
+BOOK-07,Lịch đặt phòng,Giá trị biên,Cao,Mở chi tiết phòng mẫu,Tháng hiện tại theo ngày trình duyệt,1. Bấm Nhận phòng. 2. Bấm lùi tháng để về tháng hiện tại. 3. Bấm lùi thêm một lần.,Lịch vẫn ở tháng hiện tại và không lùi sang tháng đã qua.,booking.spec.ts
+REV-01,Bình luận,Validation UI,Trung bình,Mở chi tiết phòng mẫu trong phiên khách,Phiên khách,1. Xem khu vực Bình luận.,Hiển thị “Cần đăng nhập để bình luận”.,booking.spec.ts
+BOOK-08,Lịch đặt phòng,Happy path,Cao,Mở chi tiết phòng mẫu,Ngày 10 và 12 của tháng tiếp theo,1. Mở lịch nhận phòng. 2. Chuyển sang tháng tiếp theo. 3. Chọn ngày 10 rồi ngày 12. 4. Đóng lịch.,"Hiện đúng ngày nhận và trả phòng, số đêm là 2.",booking.spec.ts
