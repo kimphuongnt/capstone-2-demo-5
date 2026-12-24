@@ -1,0 +1,74 @@
+Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
+FLT-01,Phản hồi bộ lọc Loại nơi ở,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Loại nơi ở,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-01.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-02,Phản hồi bộ lọc Giá,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Giá,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-02.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-03,Phản hồi bộ lọc Đặt ngay,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Đặt ngay,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-03.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-04,Phản hồi bộ lọc Phòng và phòng ngủ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Phòng và phòng ngủ,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-04.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-05,Phản hồi bộ lọc Bộ lọc khác,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Bộ lọc khác,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-05.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+SRC-01,Tìm phòng theo địa điểm Hồ Chí Minh,Phiên khách · mở trang chủ,Happy Path,"1. Mở bộ chọn Địa điểm.
+2. Chọn Hồ Chí Minh.
+3. Bấm tìm kiếm.",Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-01.png,rooms.spec.ts · dòng 38
+SRC-02,Tìm phòng theo địa điểm Đà Nẵng,Phiên khách · mở trang chủ,Happy Path,"1. Mở bộ chọn Địa điểm.
+2. Chọn Đà Nẵng.
+3. Bấm tìm kiếm.",Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-02.png,rooms.spec.ts · dòng 38
+SRC-03,Mở danh sách địa điểm,Phiên khách · /,UI,"1. Bấm Địa điểm.
+2. So sánh lựa chọn với thẻ trang chủ.",None và 8 địa điểm,Đủ 8 địa điểm và lựa chọn None.,Pass,"None, Hồ Chí Minh, Cần Thơ, Nha Trang, Hà Nội, Phú Quốc, Đà Nẵng, Đà Lạt, Phan Thiết",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-03.png,search-ui.spec.ts · dòng 3
+SRC-04,Tìm khi chưa chọn địa điểm,Phiên khách · /,Negative,"1. Giữ nguyên thanh tìm.
+2. Bấm kính lúp.
+3. Đọc tiêu đề và URL.",Địa điểm để trống,Có thể duyệt danh sách chung. Tiêu đề không để cụm “tại” trống trước dấu •.,Fail,/rooms · Có 218 chỗ ở tại • 25/12/2026 – 01/01/2027 · 218 đích phòng riêng biệt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,SRC-04.png,search-ui.spec.ts · dòng 16 · Đã tái hiện
+SRC-05,Giới hạn dưới số khách tìm kiếm,Phiên khách · /,Boundary,"1. Bấm Thêm khách.
+2. Đọc số khách.
+3. Kiểm tra trạng thái nút trừ.",1 khách,"Mặc định 1, nút trừ bị vô hiệu hóa.",Pass,Khách - 1 + · Nút trừ bị khóa.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-05.png,search-ui.spec.ts · dòng 36
+SRC-06,Áp dụng thay đổi số khách vào kết quả,Phiên khách · /,Happy Path,"1. Chọn Hồ Chí Minh.
+2. Tăng lên 3, giảm còn
+2. 3. Tìm.
+4. Mở lại số khách, kiểm tra sức chứa các thẻ.",3 → 2 khách,Bộ chọn còn 2 và các phòng hiển thị có sức chứa ít nhất 2.,Pass,Bộ chọn sau tìm là 2 khách. 0/113 phòng dưới 2 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-06.png,search-ui.spec.ts · dòng 50
+SRC-07,Tìm theo khoảng ngày đã chọn,Phiên khách · /,Happy Path,"1. Chọn Hà Nội.
+2. Mở lịch, sang tháng kế.
+3. Chọn 10 và 13.
+4. Tìm và đối chiếu tiêu đề.",10 → 13 tháng tới,Thanh tìm và tiêu đề kết quả giữ đúng khoảng 3 đêm.,Pass,10/01/2027 – 13/01/2027 → Có 4 chỗ ở tại Hà Nội • 10/01/2027 – 13/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-07.png,search-ui.spec.ts · dòng 79
+SRC-08,Đổi điểm đến ngay trên danh sách,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Từ Hồ Chí Minh đổi sang Đà Lạt.
+2. Tìm.
+3. Đọc lại URL và phòng đầu.",Đà Lạt,Đổi tuyến sang /rooms/da-lat và phòng đầu ở Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-08.png,search-ui.spec.ts · dòng 98
+SRC-09,Kiểm tra ngày nhanh Yesterday,Phiên khách · /,Negative,"1. Mở lịch trang chủ.
+2. Chọn Yesterday nếu được phép.
+3. Kiểm tra ngày nhận trên thanh tìm.",Yesterday,Không đặt ngày nhận đã qua trên thanh tìm kiếm.,Fail,Hôm qua 23/12/2026. Thanh tìm hiển thị 23/12/2026 – 23/12/2026,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Trung bình,SRC-09.png,search-ui.spec.ts · dòng 110 · Đã tái hiện
+SRC-10,Bỏ lựa chọn địa điểm bằng None,Phiên khách · /,Validation,"1. Chọn Cần Thơ.
+2. Mở lại bộ chọn.
+3. Chọn None.
+4. Xem nhãn địa điểm.",Cần Thơ → None,"Nhãn trở về Bạn sắp đi đâu?, bỏ lựa chọn trước.",Pass,Nhãn trở về Bạn sắp đi đâu?,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-10.png,search-ui.spec.ts · dòng 131
+SRC-11,Tìm lại sau kết quả trống,Phiên khách · /,Happy Path,"1. Tìm Hà Nội cho 12 khách.
+2. Khi không có kết quả, giảm còn
+1. 3. Tìm lại mà không tải lại trang.","Hà Nội, 12 → 1 khách","Thông báo trống biến mất, xuất hiện phòng phù hợp ở Hà Nội.",Pass,"Sau khi giảm còn 1 khách, hiển thị 4 thẻ. Có 4 chỗ ở tại Hà Nội • 25/12/2026 – 01/01/2027",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-11.png,search-ui.spec.ts · dòng 146
+SRC-12,Đối chiếu các khoảng ngày nhanh với giới hạn lịch,Phiên khách · /,Validation,"1. Mở lịch.
+2. Chọn Today, This Week, Last Week, This Month, Last Month.
+3. Đọc ngày bắt đầu từng lần.",Ngày hệ thống 24/12/2026,Phím tắt không đặt ngày bắt đầu trước giới hạn ngày hiện tại của lịch.,Fail,"Today · 24/12/2026 – 24/12/2026
+This Week · 20/12/2026 – 26/12/2026
+Last Week · 13/12/2026 – 19/12/2026
+This Month · 01/12/2026 – 31/12/2026
+Last Month · 01/11/2026 – 30/11/2026",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Trung bình,SRC-12.png,search-ui.spec.ts · dòng 169 · Đã tái hiện
+SRC-13,Tìm Phú Quốc trên màn hình nhỏ,Phiên khách · /,Happy Path,"1. Chọn Phú Quốc trên điện thoại.
+2. Bấm kính lúp.
+3. Đọc thành phố, số thẻ và tiêu đề.","390 × 844, Phú Quốc","Mở /rooms/phu-quoc, có phòng và các thẻ đều thuộc Phú Quốc.",Pass,/rooms/phu-quoc · 5/5 thẻ đúng thành phố. Có 5 chỗ ở tại Phú Quốc • 25/12/2026 – 01/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,SRC-13.png,search-ui.spec.ts · dòng 192
+SRC-14,Tìm khách đúng ngưỡng sức chứa,Phiên khách · /,Boundary,"1. Chọn Hà Nội.
+2. Tăng lên 3 khách.
+3. Tìm và đối chiếu sức chứa.","Hà Nội, 3 khách","Giữ phòng đủ 3 khách, loại phòng chỉ chứa 2 khách.",Pass,Có 1 chỗ ở tại Hà Nội • 25/12/2026 – 01/01/2027 · Sức chứa lần lượt 3 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-14.png,search-ui.spec.ts · dòng 210
+SRC-15,Đổi ngày khi đã chọn nơi và số khách,Phiên khách · /,Validation,"1. Chọn Hà Nội và 2 khách.
+2. Đổi khoảng ngày sang 11–14 tháng tới.
+3. Mở lại số khách trước khi tìm.",Hà Nội · 2 khách · 11–14 tháng kế,"Vẫn đủ tên địa điểm, 2 khách và hai ngày đã chọn.",Pass,Hà Nội 11/01/2027 – 14/01/2027 Thêm khách Khách - 2 +,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-15.png,search-ui.spec.ts · dòng 228
+SRC-16,Tìm lại từ danh sách sau khi xóa địa điểm,Phiên khách · /rooms/ha-noi,Navigation,"1. Mở kết quả Hà Nội.
+2. Chọn None.
+3. Tìm lại.
+4. So sánh tuyến và tiêu đề.",Hà Nội → None,"Quay về /rooms, không còn giới hạn Hà Nội.",Pass,/rooms · Có 218 chỗ ở tại • 25/12/2026 – 01/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-16.png,search-ui.spec.ts · dòng 246
+VAL-07,Lịch tìm kiếm trên màn hình 390 px,Phiên khách · /,UI,"1. Mở lịch.
+2. Đưa lịch vào tầm nhìn.
+3. Đo vị trí nút tháng kế, kiểm tra có thể cuộn đến nút.",390 × 844,Nút chuyển tháng nằm trong vùng nhìn thấy hoặc có thể cuộn ngang tới nút.,Pass,"Tâm nút tháng sau (333, 471) px. Nút nhận thao tác.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,VAL-07.png,validation-ui.spec.ts · dòng 142

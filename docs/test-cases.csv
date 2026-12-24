@@ -1,78 +1,243 @@
-﻿Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
+Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
 CITY-01,Mở thẻ điểm đến Hồ Chí Minh,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hồ Chí Minh,Đến /rooms/ho-chi-minh và thấy phòng tại Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh • NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-01.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hồ Chí Minh,Đến /rooms/ho-chi-minh và thấy phòng tại Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh • NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-01.png,home-ui.spec.ts · dòng 118
 CITY-02,Mở thẻ điểm đến Cần Thơ,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Cần Thơ,Đến /rooms/can-tho và thấy phòng tại Cần Thơ.,Pass,/rooms/can-tho · Toàn bộ căn hộ dịch vụ tại Cần Thơ • Closer home!!!!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-02.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Cần Thơ,Đến /rooms/can-tho và thấy phòng tại Cần Thơ.,Pass,/rooms/can-tho · Toàn bộ căn hộ dịch vụ tại Cần Thơ • Closer home!!!!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-02.png,home-ui.spec.ts · dòng 118
 CITY-03,Mở thẻ điểm đến Nha Trang,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Nha Trang,Đến /rooms/nha-trang và thấy phòng tại Nha Trang.,Pass,/rooms/nha-trang · Toàn bộ căn hộ dịch vụ tại Nha Trang • Near Hon Chong-Quiet Seaview Studio to beach,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-03.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Nha Trang,Đến /rooms/nha-trang và thấy phòng tại Nha Trang.,Pass,/rooms/nha-trang · Toàn bộ căn hộ dịch vụ tại Nha Trang • Near Hon Chong-Quiet Seaview Studio to beach,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-03.png,home-ui.spec.ts · dòng 118
 CITY-04,Mở thẻ điểm đến Hà Nội,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hà Nội,Đến /rooms/ha-noi và thấy phòng tại Hà Nội.,Pass,/rooms/ha-noi · Toàn bộ căn hộ dịch vụ tại Hà Nội • Hanoi Old Quarter Homestay - Unique Railway View,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-04.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hà Nội,Đến /rooms/ha-noi và thấy phòng tại Hà Nội.,Pass,/rooms/ha-noi · Toàn bộ căn hộ dịch vụ tại Hà Nội • Hanoi Old Quarter Homestay - Unique Railway View,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-04.png,home-ui.spec.ts · dòng 118
 CITY-05,Mở thẻ điểm đến Phú Quốc,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phú Quốc,Đến /rooms/phu-quoc và thấy phòng tại Phú Quốc.,Pass,/rooms/phu-quoc · Toàn bộ căn hộ dịch vụ tại Phú Quốc • Fisherman homestay (phòng 2 người - B),Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-05.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phú Quốc,Đến /rooms/phu-quoc và thấy phòng tại Phú Quốc.,Pass,/rooms/phu-quoc · Toàn bộ căn hộ dịch vụ tại Phú Quốc • Fisherman homestay (phòng 2 người - B),Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-05.png,home-ui.spec.ts · dòng 118
 CITY-06,Mở thẻ điểm đến Đà Nẵng,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Nẵng,Đến /rooms/da-nang và thấy phòng tại Đà Nẵng.,Pass,/rooms/da-nang · Toàn bộ căn hộ dịch vụ tại Đà Nẵng • Studio mới & ấm cúng | Riverside | Bên cạnh Cầu Hàn,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-06.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Nẵng,Đến /rooms/da-nang và thấy phòng tại Đà Nẵng.,Pass,/rooms/da-nang · Toàn bộ căn hộ dịch vụ tại Đà Nẵng • Studio mới & ấm cúng | Riverside | Bên cạnh Cầu Hàn,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-06.png,home-ui.spec.ts · dòng 118
 CITY-07,Mở thẻ điểm đến Đà Lạt,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Lạt,Đến /rooms/da-lat và thấy phòng tại Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt • Phòng mùa hè,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-07.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Lạt,Đến /rooms/da-lat và thấy phòng tại Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt • Phòng mùa hè,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-07.png,home-ui.spec.ts · dòng 118
 CITY-08,Mở thẻ điểm đến Phan Thiết,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phan Thiết,Đến /rooms/phan-thiet và thấy phòng tại Phan Thiết.,Pass,/rooms/phan-thiet · Toàn bộ căn hộ dịch vụ tại Phan Thiết • Hill Lodge Mũi Né - Ngôi nhà nhỏ gần bãi biển,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-08.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phan Thiết,Đến /rooms/phan-thiet và thấy phòng tại Phan Thiết.,Pass,/rooms/phan-thiet · Toàn bộ căn hộ dịch vụ tại Phan Thiết • Hill Lodge Mũi Né - Ngôi nhà nhỏ gần bãi biển,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-08.png,home-ui.spec.ts · dòng 118
 HOME-01,Hiển thị các khối chính,Phiên khách · /,Smoke,"1. Mở trang chủ.
-2. Đọc tiêu đề, thanh tìm kiếm và đếm thẻ.",1440 × 900,"Thấy Cyberbnb, Belong anywhere, ba trường tìm kiếm, nút tìm, 8 điểm đến và 4 chủ đề.",Pass,12 thẻ điều hướng. Có ngày và nút tìm ✓. Thiếu nhãn 0.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-01.png,Bổ sung · UI-extended.ts
+2. Đọc tiêu đề, thanh tìm kiếm và đếm thẻ.",1440 × 900,"Thấy Cyberbnb, Belong anywhere, ba trường tìm kiếm, nút tìm, 8 điểm đến và 4 chủ đề.",Pass,12 thẻ điều hướng. Có ngày và nút tìm ✓. Thiếu nhãn 0.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-01.png,home-ui.spec.ts · dòng 3
 HOME-02,Mở và thu menu tài khoản,Phiên khách · /,UI,"1. Bấm biểu tượng tài khoản.
 2. Xem hai lựa chọn.
-3. Bấm lại biểu tượng.",Khách chưa đăng nhập,"Menu có Đăng nhập và Đăng ký, đóng sau lần bấm thứ hai.",Pass,Hiện đủ hai mục ✓. Thu menu ✓.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-02.png,Bổ sung · UI-extended.ts
+3. Bấm lại biểu tượng.",Khách chưa đăng nhập,"Menu có Đăng nhập và Đăng ký, đóng sau lần bấm thứ hai.",Pass,Hiện đủ hai mục Đăng nhập và Đăng ký. Menu đã đóng sau lần bấm thứ hai.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-02.png,home-ui.spec.ts · dòng 26
 HOME-03,Kiểm tra cấu trúc chân trang và liên kết,Phiên khách · /,UI,"1. Cuộn cuối trang.
 2. Đếm nhóm và liên kết CyberSoft.
-3. Đọc địa chỉ liên kết.","4 nhóm, 27 liên kết","Bốn tiêu đề hiển thị, 27 liên kết có đích HTTPS của CyberSoft.",Pass,"4 nhóm, 27 liên kết đến cybersoft.edu.vn. Chỉ kiểm tra đích khai báo.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-03.png,Bổ sung · UI-extended.ts · Đã kiểm tra lại.
+3. Đọc địa chỉ liên kết.","4 nhóm, 27 liên kết","Bốn tiêu đề hiển thị, 27 liên kết có đích HTTPS của CyberSoft.",Pass,"4 nhóm, 27 liên kết đến cybersoft.edu.vn. Chỉ kiểm tra đích khai báo.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-03.png,home-ui.spec.ts · dòng 83
 MOB-01,Chiều rộng trang chủ trên di động,Phiên khách · /,UI,"1. Mở trang ở 390 × 844.
 2. Đo chiều rộng trang.
-3. Kiểm tra vị trí ngang của thành phần chính.",Kính lúp,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 249–261 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-01.png,Bổ sung · UI-extended.ts
+3. Kiểm tra vị trí ngang của thành phần chính.",Kính lúp,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 249–261 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-01.png,responsive-ui.spec.ts · dòng 7
 NAV-01,Trở về trang chủ từ danh sách,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Bấm Home.
 2. Mở lại danh sách.
 3. Bấm logo CyberSoft.","Home, CyberSoft",Mỗi liên kết về / và hiển thị Cyberbnb.,Pass,"Home → / Cyberbnb
-CyberSoft → / Cyberbnb",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-01.png,Bổ sung · UI-extended.ts
+CyberSoft → / Cyberbnb",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-01.png,home-ui.spec.ts · dòng 42
 NAV-02,Đích của các liên kết giới thiệu,Phiên khách · /,Navigation,"1. Đọc href.
 2. Bấm từng mục.
 3. So sánh URL, tiêu đề và vị trí trang.","About, Services, Pricing, Contact",Mỗi mục đưa tới phần hoặc trang tương ứng. Cần xác nhận phạm vi website demo.,Blocked,"About → / (y=0)
 Services → / (y=0)
-Pricing → /# (y=0)
-Contact → /# (y=0)
-Chưa có đặc tả đích đến.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-02.png,Bổ sung · UI-extended.ts · Cần xác nhận yêu cầu.
+Pricing → / (y=0)
+Contact → / (y=0)
+Chưa có đặc tả đích đến.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-02.png,home-ui.spec.ts · dòng 60 · Chờ tiêu chí
 NAV-03,Trở về đầu trang từ chân trang,Phiên khách · /,Navigation,"1. Cuộn đến cuối trang.
 2. Bấm mũi tên lên ở góc dưới phải.
-3. Đợi trang dừng cuộn.",1440 × 900,Về đầu trang và thấy Cyberbnb.,Pass,Vị trí cuộn từ 1060 px về 0 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-03.png,Bổ sung · UI-extended.ts
+3. Đợi trang dừng cuộn.",1440 × 900,Về đầu trang và thấy Cyberbnb.,Pass,Vị trí cuộn từ 1060 px về 0 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-03.png,home-ui.spec.ts · dòng 100
 SMK-01,Mở danh sách phòng Hồ Chí Minh,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Toàn bộ nhà.",Toàn bộ nhà → Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-01.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Toàn bộ nhà.",Toàn bộ nhà → Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-01.png,rooms.spec.ts · dòng 5
 SMK-02,Mở danh sách phòng Nha Trang,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Chỗ ở độc đáo.",Chỗ ở độc đáo → Nha Trang,URL /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Pass,Đã đến /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-02.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Chỗ ở độc đáo.",Chỗ ở độc đáo → Nha Trang,URL /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Pass,Đã đến /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-02.png,rooms.spec.ts · dòng 5
 SMK-03,Mở danh sách phòng Đà Lạt,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Trang trại và thiên nhiên.",Trang trại và thiên nhiên → Đà Lạt,URL /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Pass,Đã đến /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-03.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Trang trại và thiên nhiên.",Trang trại và thiên nhiên → Đà Lạt,URL /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Pass,Đã đến /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-03.png,rooms.spec.ts · dòng 5
 SMK-04,Mở danh sách phòng Đà Nẵng,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Cho phép mang theo thú cưng.",Cho phép mang theo thú cưng → Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-04.png,rooms.spec.ts · dòng 5 · 98ac2b4
-SRC-01,Tìm phòng theo địa điểm Hồ Chí Minh,Phiên khách; trang chủ truy cập được.,Happy path / Tìm kiếm,"1. Mở bộ chọn Địa điểm.
+2. Bấm Cho phép mang theo thú cưng.",Cho phép mang theo thú cưng → Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-04.png,rooms.spec.ts · dòng 5
+FLT-01,Phản hồi bộ lọc Loại nơi ở,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Loại nơi ở,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-01.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-02,Phản hồi bộ lọc Giá,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Giá,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-02.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-03,Phản hồi bộ lọc Đặt ngay,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Đặt ngay,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-03.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-04,Phản hồi bộ lọc Phòng và phòng ngủ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Phòng và phòng ngủ,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-04.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+FLT-05,Phản hồi bộ lọc Bộ lọc khác,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi nhận danh sách.
+2. Bấm bộ lọc trên thanh tìm.
+3. Quan sát nội dung, nút và hộp thoại.",Bộ lọc khác,Có giao diện hoặc trạng thái áp dụng bộ lọc. Cần xác nhận chức năng đã triển khai.,Blocked,"Sau 1 giây, nội dung, nút, hộp thoại và URL không đổi. Chưa xác nhận chức năng lọc.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,FLT-05.png,search-ui.spec.ts · dòng 261 · Chờ tiêu chí
+SRC-01,Tìm phòng theo địa điểm Hồ Chí Minh,Phiên khách · mở trang chủ,Happy Path,"1. Mở bộ chọn Địa điểm.
 2. Chọn Hồ Chí Minh.
-3. Bấm tìm kiếm.",Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,"Playwright report đánh dấu Passed; thời gian 4,2 giây.",N/A,N/A,rooms.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp; chưa có ảnh chi tiết assertion.
-SRC-02,Tìm phòng theo địa điểm Đà Nẵng,Phiên khách; trang chủ truy cập được.,Happy path / Tìm kiếm,"1. Mở bộ chọn Địa điểm.
+3. Bấm tìm kiếm.",Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-01.png,rooms.spec.ts · dòng 38
+SRC-02,Tìm phòng theo địa điểm Đà Nẵng,Phiên khách · mở trang chủ,Happy Path,"1. Mở bộ chọn Địa điểm.
 2. Chọn Đà Nẵng.
-3. Bấm tìm kiếm.",Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,"Playwright report đánh dấu Passed; thời gian 3,1 giây.",N/A,N/A,rooms.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp; chưa có ảnh chi tiết assertion.
-ROOM-01,Mở đúng phòng đã chọn từ danh sách,Phòng mẫu xuất hiện trong danh sách Hồ Chí Minh.,Happy path / Chi tiết phòng,"1. Mở danh sách Hồ Chí Minh.
-2. Bấm phòng theo mã phòng 1 và tên.",NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,"Mở /room-detail/1, thấy tên phòng tương ứng và nút Đặt phòng.",Pass,"Playwright report đánh dấu Passed; thời gian 4,2 giây.",N/A,N/A,rooms.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp; chưa có ảnh chi tiết assertion.
-BOOK-01,Tăng và giảm số khách trong khu vực đặt phòng,Mở chi tiết phòng mẫu.,Happy path / Số khách,"1. Kiểm tra số khách mặc định.
+3. Bấm tìm kiếm.",Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-02.png,rooms.spec.ts · dòng 38
+SRC-03,Mở danh sách địa điểm,Phiên khách · /,UI,"1. Bấm Địa điểm.
+2. So sánh lựa chọn với thẻ trang chủ.",None và 8 địa điểm,Đủ 8 địa điểm và lựa chọn None.,Pass,"None, Hồ Chí Minh, Cần Thơ, Nha Trang, Hà Nội, Phú Quốc, Đà Nẵng, Đà Lạt, Phan Thiết",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-03.png,search-ui.spec.ts · dòng 3
+SRC-04,Tìm khi chưa chọn địa điểm,Phiên khách · /,Negative,"1. Giữ nguyên thanh tìm.
+2. Bấm kính lúp.
+3. Đọc tiêu đề và URL.",Địa điểm để trống,Có thể duyệt danh sách chung. Tiêu đề không để cụm “tại” trống trước dấu •.,Fail,/rooms · Có 218 chỗ ở tại • 25/12/2026 – 01/01/2027 · 218 đích phòng riêng biệt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,SRC-04.png,search-ui.spec.ts · dòng 16 · Đã tái hiện
+SRC-05,Giới hạn dưới số khách tìm kiếm,Phiên khách · /,Boundary,"1. Bấm Thêm khách.
+2. Đọc số khách.
+3. Kiểm tra trạng thái nút trừ.",1 khách,"Mặc định 1, nút trừ bị vô hiệu hóa.",Pass,Khách - 1 + · Nút trừ bị khóa.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-05.png,search-ui.spec.ts · dòng 36
+SRC-06,Áp dụng thay đổi số khách vào kết quả,Phiên khách · /,Happy Path,"1. Chọn Hồ Chí Minh.
+2. Tăng lên 3, giảm còn
+2. 3. Tìm.
+4. Mở lại số khách, kiểm tra sức chứa các thẻ.",3 → 2 khách,Bộ chọn còn 2 và các phòng hiển thị có sức chứa ít nhất 2.,Pass,Bộ chọn sau tìm là 2 khách. 0/113 phòng dưới 2 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-06.png,search-ui.spec.ts · dòng 50
+SRC-07,Tìm theo khoảng ngày đã chọn,Phiên khách · /,Happy Path,"1. Chọn Hà Nội.
+2. Mở lịch, sang tháng kế.
+3. Chọn 10 và 13.
+4. Tìm và đối chiếu tiêu đề.",10 → 13 tháng tới,Thanh tìm và tiêu đề kết quả giữ đúng khoảng 3 đêm.,Pass,10/01/2027 – 13/01/2027 → Có 4 chỗ ở tại Hà Nội • 10/01/2027 – 13/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-07.png,search-ui.spec.ts · dòng 79
+SRC-08,Đổi điểm đến ngay trên danh sách,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Từ Hồ Chí Minh đổi sang Đà Lạt.
+2. Tìm.
+3. Đọc lại URL và phòng đầu.",Đà Lạt,Đổi tuyến sang /rooms/da-lat và phòng đầu ở Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-08.png,search-ui.spec.ts · dòng 98
+SRC-09,Kiểm tra ngày nhanh Yesterday,Phiên khách · /,Negative,"1. Mở lịch trang chủ.
+2. Chọn Yesterday nếu được phép.
+3. Kiểm tra ngày nhận trên thanh tìm.",Yesterday,Không đặt ngày nhận đã qua trên thanh tìm kiếm.,Fail,Hôm qua 23/12/2026. Thanh tìm hiển thị 23/12/2026 – 23/12/2026,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Trung bình,SRC-09.png,search-ui.spec.ts · dòng 110 · Đã tái hiện
+SRC-10,Bỏ lựa chọn địa điểm bằng None,Phiên khách · /,Validation,"1. Chọn Cần Thơ.
+2. Mở lại bộ chọn.
+3. Chọn None.
+4. Xem nhãn địa điểm.",Cần Thơ → None,"Nhãn trở về Bạn sắp đi đâu?, bỏ lựa chọn trước.",Pass,Nhãn trở về Bạn sắp đi đâu?,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-10.png,search-ui.spec.ts · dòng 131
+SRC-11,Tìm lại sau kết quả trống,Phiên khách · /,Happy Path,"1. Tìm Hà Nội cho 12 khách.
+2. Khi không có kết quả, giảm còn
+1. 3. Tìm lại mà không tải lại trang.","Hà Nội, 12 → 1 khách","Thông báo trống biến mất, xuất hiện phòng phù hợp ở Hà Nội.",Pass,"Sau khi giảm còn 1 khách, hiển thị 4 thẻ. Có 4 chỗ ở tại Hà Nội • 25/12/2026 – 01/01/2027",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-11.png,search-ui.spec.ts · dòng 146
+SRC-12,Đối chiếu các khoảng ngày nhanh với giới hạn lịch,Phiên khách · /,Validation,"1. Mở lịch.
+2. Chọn Today, This Week, Last Week, This Month, Last Month.
+3. Đọc ngày bắt đầu từng lần.",Ngày hệ thống 24/12/2026,Phím tắt không đặt ngày bắt đầu trước giới hạn ngày hiện tại của lịch.,Fail,"Today · 24/12/2026 – 24/12/2026
+This Week · 20/12/2026 – 26/12/2026
+Last Week · 13/12/2026 – 19/12/2026
+This Month · 01/12/2026 – 31/12/2026
+Last Month · 01/11/2026 – 30/11/2026",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Trung bình,SRC-12.png,search-ui.spec.ts · dòng 169 · Đã tái hiện
+SRC-13,Tìm Phú Quốc trên màn hình nhỏ,Phiên khách · /,Happy Path,"1. Chọn Phú Quốc trên điện thoại.
+2. Bấm kính lúp.
+3. Đọc thành phố, số thẻ và tiêu đề.","390 × 844, Phú Quốc","Mở /rooms/phu-quoc, có phòng và các thẻ đều thuộc Phú Quốc.",Pass,/rooms/phu-quoc · 5/5 thẻ đúng thành phố. Có 5 chỗ ở tại Phú Quốc • 25/12/2026 – 01/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,SRC-13.png,search-ui.spec.ts · dòng 192
+SRC-14,Tìm khách đúng ngưỡng sức chứa,Phiên khách · /,Boundary,"1. Chọn Hà Nội.
+2. Tăng lên 3 khách.
+3. Tìm và đối chiếu sức chứa.","Hà Nội, 3 khách","Giữ phòng đủ 3 khách, loại phòng chỉ chứa 2 khách.",Pass,Có 1 chỗ ở tại Hà Nội • 25/12/2026 – 01/01/2027 · Sức chứa lần lượt 3 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-14.png,search-ui.spec.ts · dòng 210
+SRC-15,Đổi ngày khi đã chọn nơi và số khách,Phiên khách · /,Validation,"1. Chọn Hà Nội và 2 khách.
+2. Đổi khoảng ngày sang 11–14 tháng tới.
+3. Mở lại số khách trước khi tìm.",Hà Nội · 2 khách · 11–14 tháng kế,"Vẫn đủ tên địa điểm, 2 khách và hai ngày đã chọn.",Pass,Hà Nội 11/01/2027 – 14/01/2027 Thêm khách Khách - 2 +,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-15.png,search-ui.spec.ts · dòng 228
+SRC-16,Tìm lại từ danh sách sau khi xóa địa điểm,Phiên khách · /rooms/ha-noi,Navigation,"1. Mở kết quả Hà Nội.
+2. Chọn None.
+3. Tìm lại.
+4. So sánh tuyến và tiêu đề.",Hà Nội → None,"Quay về /rooms, không còn giới hạn Hà Nội.",Pass,/rooms · Có 218 chỗ ở tại • 25/12/2026 – 01/01/2027,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SRC-16.png,search-ui.spec.ts · dòng 246
+VAL-07,Lịch tìm kiếm trên màn hình 390 px,Phiên khách · /,UI,"1. Mở lịch.
+2. Đưa lịch vào tầm nhìn.
+3. Đo vị trí nút tháng kế, kiểm tra có thể cuộn đến nút.",390 × 844,Nút chuyển tháng nằm trong vùng nhìn thấy hoặc có thể cuộn ngang tới nút.,Pass,"Tâm nút tháng sau (333, 471) px. Nút nhận thao tác.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,VAL-07.png,validation-ui.spec.ts · dòng 142
+LIST-01,Đối chiếu số lượng và địa điểm,Phiên khách · /rooms/ho-chi-minh,UI,"1. Đọc số lượng trên tiêu đề.
+2. Đếm thẻ phòng.
+3. So sánh địa điểm từng thẻ.","Hồ Chí Minh, mặc định","Số thẻ bằng tiêu đề, đúng thành phố.",Pass,"Tiêu đề 125, hiển thị 125 thẻ. Sai địa điểm 0.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-01.png,room-list-ui.spec.ts · dòng 3
+LIST-02,Thẻ phòng và vùng bản đồ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Xem thẻ phòng
+1. 2. Kiểm tra thông tin và khung bản đồ trên desktop.",Phòng 1,"Thấy tên, sức chứa, số giường, giá theo đêm và vùng bản đồ.",Pass,Guest favorite Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh NewApt D1 - Cozy studio - NU apt - 500m Bui Vien! 3 khách • Phòng studio • 1 phòng ngủ • 1 giường • 1 phòn. Khung bản đồ hiển thị.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-02.png,room-list-ui.spec.ts · dòng 17
+LIST-03,Phản hồi nút trái tim khi chưa đăng nhập,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi màu trái tim đầu.
+2. Bấm trái tim.
+3. Quan sát phản hồi.",Thẻ đầu tiên,Đổi trạng thái hoặc hiển thị hướng dẫn. Chưa có đặc tả lưu yêu thích.,Blocked,"rgba(0, 0, 0, 0.5) → đã rời thẻ. Đường dẫn /room-detail/1. Chưa xác định yêu cầu cho khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-03.png,room-list-ui.spec.ts · dòng 31 · Chờ tiêu chí
+LIST-04,Nút Guest favorite trên thẻ,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Xác định phòng đầu.
+2. Bấm Guest favorite.
+3. Ghi nhận đích.",Nhãn Guest favorite,Xác định nhãn có mở đúng chi tiết hay có hành vi riêng.,Pass,Bấm nhãn mở /room-detail/1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-04.png,room-list-ui.spec.ts · dòng 45
+LIST-05,Quay lại danh sách bằng trình duyệt,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Mở phòng
+1. 2. Dùng Back.
+3. Tìm lại phòng 1.",/room-detail/1,Về danh sách Hồ Chí Minh có lại phòng 1.,Pass,Back → /rooms/ho-chi-minh. Có phòng 1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-05.png,room-list-ui.spec.ts · dòng 57
+LIST-06,Không còn phòng đủ sức chứa,Phiên khách · /,Negative,"1. Chọn Hà Nội.
+2. Tăng số khách lên 12.
+3. Tìm.
+4. Đọc trạng thái rỗng.","Hà Nội, 12 khách","Khi không có phòng phù hợp, có thông báo rõ ràng và không còn thẻ phòng.",Pass,Không tìm thấy phòng phù hợp cho bạn tại Ha Noi !!! · 0 thẻ.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-06.png,room-list-ui.spec.ts · dòng 72
+MOB-03,Chiều rộng danh sách trên di động,Phiên khách · /rooms/ho-chi-minh,UI,"1. Mở trang ở 390 × 844.
+2. Đo chiều rộng trang.
+3. Kiểm tra vị trí ngang của thành phần chính.",Thẻ phòng đầu,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Fail,Trang 400 px trên màn 390 px. Phạm vi ngang 20–371 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,Trung bình,MOB-03.png,responsive-ui.spec.ts · dòng 7 · Đã tái hiện
+MOB-04,Chiều rộng chi tiết trên di động,Phiên khách · /room-detail/1,UI,"1. Mở trang ở 390 × 844.
+2. Đo chiều rộng trang.
+3. Kiểm tra vị trí ngang của thành phần chính.",Nút Đặt phòng,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 46–345 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-04.png,responsive-ui.spec.ts · dòng 7
+REV-01,Chi tiết phòng nhắc đăng nhập để bình luận,Mở chi tiết phòng mẫu trong phiên khách · /room-detail/1,Validation,1. Xem khu vực Bình luận.,Phiên khách,Hiển thị “Cần đăng nhập để bình luận”.,Pass,Thấy “Cần đăng nhập để bình luận”.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,REV-01.png,booking.spec.ts · dòng 34
+REV-02,Ngày hiển thị của bình luận,Phiên khách · /room-detail/1,Validation,"1. Đợi danh sách bình luận tải.
+2. Tìm chuỗi Invalid date trong các bình luận.
+3. Cuộn tới lần đầu nếu có.",Bình luận công khai phòng 1,Không hiện chuỗi lỗi Invalid date cho người xem.,Fail,Tìm thấy 119 lần “Invalid date” trong khu vực bình luận.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,REV-02.png,room-detail-ui.spec.ts · dòng 127 · Đã tái hiện
+ROOM-01,Mở đúng phòng đã chọn từ danh sách,Phòng mẫu xuất hiện trong danh sách Hồ Chí Minh,Happy Path,"1. Mở Toàn bộ nhà.
+2. Bấm phòng 1 từ danh sách Hồ Chí Minh.",NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,"Mở /room-detail/1, thấy tên phòng tương ứng và nút Đặt phòng.",Pass,Mở /room-detail/1. Thấy tiêu đề đúng phòng 1 và nút Đặt phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-01.png,rooms.spec.ts · dòng 22
+ROOM-02,Thông tin phòng khớp với thẻ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Đọc giá và sức chứa phòng
+1. 2. Mở chi tiết, so sánh.",Phòng 1,Giá mỗi đêm và số khách bằng giá trị trên thẻ.,Pass,Thẻ $28 · 3 khách. Chi tiết $28 · 3 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-02.png,room-detail-ui.spec.ts · dòng 3
+ROOM-03,Xem trước và đóng ảnh,Phiên khách · /room-detail/1,Happy Path,"1. Bấm ảnh đầu trong bộ ảnh.
+2. Kiểm tra ảnh lớn.
+3. Nhấn Esc.",Ảnh đầu tiên,Ảnh lớn tải được và đóng bằng Esc.,Pass,Chiều rộng ảnh gốc 1377 px. Đã đóng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-03.png,room-detail-ui.spec.ts · dòng 27
+ROOM-04,Quay lại theo liên kết thành phố,Phiên khách · /room-detail/1,Navigation,"1. Bấm liên kết vị trí dưới tên phòng.
+2. Xem địa điểm trên danh sách.","Hồ Chí Minh, Việt Nam",Mở lại danh sách Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-04.png,room-detail-ui.spec.ts · dòng 46
+ROOM-05,Thu gọn tiện nghi phòng,Phiên khách · /room-detail/1,UI,"1. Đếm tiện nghi.
+2. Bấm Ẩn bớt tiện nghi.
+3. Kiểm tra danh sách và nhãn.","Wifi, Tivi, Bãi đỗ xe, Bàn ủi, Hồ bơi, Máy giặt",Bấm ẩn làm giảm số mục hoặc chuyển nút sang mở rộng.,Fail,6 → 6 mục. Nhãn vẫn là “Ẩn bớt tiện nghi”.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,ROOM-05.png,room-detail-ui.spec.ts · dòng 59 · Đã tái hiện
+ROOM-06,Dịch mô tả phòng,Phiên khách · /room-detail/1,UI,"1. Xem mô tả.
+2. Bấm Dịch sang tiếng Anh.
+3. Kiểm tra thay đổi.","Phòng 1, tiếng Việt",Nội dung chuyển sang tiếng Anh hoặc hiển thị phản hồi xử lý.,Blocked,"Nhãn và mô tả vẫn bằng tiếng Việt sau 2,3 giây. Chưa xác nhận hỗ trợ dịch.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-06.png,room-detail-ui.spec.ts · dòng 86 · Chờ tiêu chí
+ROOM-07,Kiểm tra hai liên kết Hiển thị thêm,Phiên khách · /room-detail/1,UI,"1. Bấm Hiển thị thêm tại Vệ sinh tăng cường.
+2. Nhấn Esc.
+3. Làm tương tự ở phần mô tả.",Hai nhãn Hiển thị thêm,Có nội dung mở rộng hoặc hộp thoại. Xác minh yêu cầu cho demo.,Blocked,1/2 thao tác thay đổi văn bản hoặc hiện hộp thoại. Cần xác nhận nội dung mở rộng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-07.png,room-detail-ui.spec.ts · dòng 105 · Chờ tiêu chí
+ROOM-08,Chọn đúng hai phòng trùng tên,Phiên khách · /rooms/ha-noi,Validation,"1. Đối chiếu hai thẻ 11 và 12 cùng tên.
+2. Mở lần lượt, trở về sau phòng 11.
+3. So sánh mã, tiêu đề và giá mỗi phòng.",Hà Nội · phòng 11 và 12,Chi tiết có đúng mã và giá tương ứng dù tên trùng nhau.,Pass,"/room-detail/11 · thẻ $15, chi tiết $15
+/room-detail/12 · thẻ $18, chi tiết $18",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-08.png,room-detail-ui.spec.ts · dòng 152
+ROOM-09,Phóng to và thu nhỏ ảnh,Phiên khách · /room-detail/1,UI,"1. Mở hình đầu.
+2. Bấm phóng to, đo chiều rộng.
+3. Bấm thu nhỏ, đo lại.",Ảnh chính phòng 1,Ảnh rộng hơn sau khi phóng to và trở lại kích thước đầu khi thu nhỏ.,Pass,1377 → 2066 → 1377 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-09.png,room-detail-ui.spec.ts · dòng 184
+ROOM-10,Xoay ảnh và đóng bằng nút X,Phiên khách · /room-detail/1,UI,"1. Mở ảnh.
+2. Xoay phải.
+3. Kiểm tra chiều và bấm X.","Ảnh phòng 1, xoay 90°",Chiều rộng và chiều cao hoán đổi. Nút đóng đưa về đúng phòng.,Pass,1377×477 → 477×1377 px. Đã đóng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-10.png,room-detail-ui.spec.ts · dòng 203
+ROOM-11,Tải lại trực tiếp trang chi tiết Hà Nội,Phiên khách · /rooms/ha-noi,Navigation,"1. Bấm phòng 10.
+2. Tải lại trang.
+3. Đối chiếu tiêu đề, vị trí và nút đặt.","Phòng 10, Hà Nội",Giữ đúng phòng sau khi tải lại và có thể mở khu vực đặt phòng.,Pass,"/room-detail/10 · Hanoi Old Quarter Homestay - Unique Railway View. Hà Nội ✓, nút đặt ✓.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-11.png,room-detail-ui.spec.ts · dòng 226
+BOOK-01,Tăng và giảm số khách trong khu vực đặt phòng,Mở chi tiết phòng mẫu · /room-detail/1,Happy Path,"1. Kiểm tra số khách mặc định.
 2. Bấm +.
-3. Bấm –.",1 → 2 → 1 khách,"Số khách lần lượt là 1, 2 và 1.",Pass,"Playwright report đánh dấu Passed; thời gian 7,9 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp; chưa có ảnh chi tiết assertion.
-BOOK-02,Khách chưa đăng nhập được nhắc khi đặt phòng,Mở chi tiết phòng mẫu trong phiên khách.,Validation UI / Đặt phòng,1. Bấm Đặt phòng.,Ngày và khách mặc định,Hiển thị “Vui lòng đăng nhập để tiếp tục đặt phòng.”,Pass,"Playwright report đánh dấu Passed; thời gian 1,5 giây.",N/A,N/A,booking.spec.ts,"Chỉ kiểm tra lời nhắc đăng nhập, không kiểm thử chức năng Login."
-BOOK-03,Không giảm số khách xuống dưới một,Mở chi tiết phòng mẫu.,Giá trị biên / Số khách,"1. Xác nhận số khách bằng 1.
-2. Bấm –.",1 khách,Số khách giữ nguyên 1 và hiện cảnh báo tối thiểu.,Pass,"Playwright report đánh dấu Passed; thời gian 1,3 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp.
-BOOK-04,Có thể mở lịch chọn ngày từ chi tiết phòng,Mở chi tiết phòng mẫu.,Sanity / Lịch đặt phòng,1. Bấm Nhận phòng.,Trường Nhận phòng,Hộp thoại lịch chọn ngày xuất hiện.,Pass,"Playwright report đánh dấu Passed; thời gian 1,7 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp.
-BOOK-05,Tạo lượt đặt phòng E2E (có ghi dữ liệu),Cần phiên test hợp lệ và bật tùy chọn tạo lượt đặt phòng.,Happy path E2E / Ghi dữ liệu,"1. Bấm Đặt phòng.
-2. Xem ngày và số khách.
-3. Bấm Xác nhận.","Phòng 1, ngày mặc định, 1 khách","API trả thành công; request chứa đúng phòng, số khách và ngày trả sau ngày nhận; UI hiển thị thành công và đóng hộp thoại.",Skipped,Playwright report/log hiển thị 1 test bị skipped; không có kết quả thực tế để đánh giá.,N/A,N/A,booking-write.spec.ts,"Mặc định skip theo README; cần storageState và ENABLE_BOOKING_WRITE=true, chỉ chạy khi được nhóm cho phép."
-BOOK-06,Không tăng số khách vượt sức chứa của phòng,Mở chi tiết phòng mẫu.,Giá trị biên / Số khách,"1. Tăng số khách lên 3.
-2. Bấm + thêm một lần.",Sức chứa 3 khách,Số khách giữ nguyên 3.,Pass,"Playwright report đánh dấu Passed; thời gian 2,6 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp.
-BOOK-07,Lịch không lùi trước tháng có ngày đặt hợp lệ,Mở chi tiết phòng mẫu.,Giá trị biên / Lịch đặt phòng,"1. Bấm Nhận phòng.
-2. Bấm lùi tháng về tháng hiện tại.
-3. Bấm lùi thêm một lần.",Tháng hiện tại theo ngày trình duyệt,Lịch vẫn ở tháng hiện tại và không lùi sang tháng đã qua.,Pass,"Playwright report đánh dấu Passed; thời gian 3,2 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp.
-REV-01,Chi tiết phòng nhắc đăng nhập để bình luận,Mở chi tiết phòng mẫu trong phiên khách.,Validation UI / Bình luận,1. Xem khu vực Bình luận.,Phiên khách,Hiển thị “Cần đăng nhập để bình luận”.,Pass,"Playwright report đánh dấu Passed; thời gian 1,2 giây.",N/A,N/A,booking.spec.ts,"Chỉ kiểm tra lời nhắc đăng nhập, không kiểm thử chức năng Login."
-BOOK-08,Đổi ngày nhận và trả phòng rồi kiểm tra số đêm,Mở chi tiết phòng mẫu.,Happy path / Lịch đặt phòng,"1. Mở lịch nhận phòng.
+3. Bấm –.",1 → 2 → 1 khách,"Số khách lần lượt là 1, 2 và 1.",Pass,Số khách lần lượt hiển thị 1 → 2 → 1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-01.png,booking.spec.ts · dòng 11
+BOOK-02,Khách chưa đăng nhập được nhắc khi đặt phòng,Mở chi tiết phòng mẫu trong phiên khách · /room-detail/1,Validation,1. Bấm Đặt phòng.,Ngày và khách mặc định,Hiển thị “Vui lòng đăng nhập để tiếp tục đặt phòng.”,Pass,Thấy “Vui lòng đăng nhập để tiếp tục đặt phòng.”,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-02.png,booking.spec.ts · dòng 25
+BOOK-03,Không giảm số khách xuống dưới một,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Xác nhận số khách bằng
+1. 2. Bấm –.",1 khách,Số khách giữ nguyên 1 và hiện cảnh báo tối thiểu.,Pass,"Vẫn 1 khách, hiện “Phải có tối thiểu 1 khách!”.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-03.png,booking.spec.ts · dòng 40
+BOOK-04,Có thể mở lịch chọn ngày từ chi tiết phòng,Mở chi tiết phòng mẫu · /room-detail/1,Smoke,1. Bấm Nhận phòng.,Trường Nhận phòng,Hộp thoại lịch chọn ngày xuất hiện.,Pass,Hộp thoại chọn ngày xuất hiện sau khi bấm Nhận phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-04.png,booking.spec.ts · dòng 51
+BOOK-05,Xác nhận tạo đặt phòng thành công,"Phiên test đã đăng nhập, chỉ tạo đúng 1 lượt",Happy Path,"1. Chọn đúng 1 đêm và 1 khách.
+2. Bấm Đặt phòng, đối chiếu phòng và ngày.
+3. Xác nhận đúng 1 lần khi khớp.",Phòng 1 · 1 khách · 25–26/12/2026,"Khi được phép xác nhận, UI báo thành công và đóng hộp thoại.",Skipped,Playwright bỏ qua trước khi thao tác. Chưa cấu hình phiên test và không bật tạo lượt đặt phòng.,Chromium · Windows · Đã tắt ghi dữ liệu,,logs/run.log,booking-write.spec.ts · dòng 10 · Tắt ghi dữ liệu
+BOOK-06,Không tăng số khách vượt sức chứa của phòng,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Tăng số khách lên
+3. 2. Bấm + thêm một lần.",Sức chứa 3 khách,Số khách giữ nguyên 3.,Pass,"Tăng tới 3, bấm + thêm một lần vẫn 3 khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-06.png,booking.spec.ts · dòng 58
+BOOK-07,Lịch không lùi trước tháng có ngày đặt hợp lệ,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Bấm Nhận phòng.
+2. Bấm lùi tháng để về tháng hiện tại.
+3. Bấm lùi thêm một lần.",Tháng hiện tại theo ngày trình duyệt,Lịch vẫn ở tháng hiện tại và không lùi sang tháng đã qua.,Pass,"Sau hai lượt bấm lùi, lịch vẫn ở tháng 12/2026.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-07.png,booking.spec.ts · dòng 71
+BOOK-08,Đổi ngày nhận và trả phòng rồi kiểm tra số đêm,Mở chi tiết phòng mẫu · /room-detail/1,Happy Path,"1. Mở lịch nhận phòng.
 2. Chuyển sang tháng tiếp theo.
 3. Chọn ngày 10 rồi ngày 12.
-4. Đóng lịch.",Ngày 10 và 12 của tháng tiếp theo,Hiện đúng ngày nhận và trả phòng; số đêm là 2.,Pass,"Playwright report đánh dấu Passed; thời gian 4,2 giây.",N/A,N/A,booking.spec.ts,Kết quả từ lần chạy npm test do người dùng cung cấp.
+4. Đóng lịch.",Ngày 10 và 12 của tháng tiếp theo,"Hiện đúng ngày nhận và trả phòng, số đêm là 2.",Pass,"Ngày 10 và 12 của tháng đã chọn hiển thị đúng, có dòng X 2 nights.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-08.png,booking.spec.ts · dòng 88
+BOOK-09,Chặn ngày nhận trong quá khứ,Phiên khách · /room-detail/1,Validation,"1. Mở Nhận phòng.
+2. Xem trạng thái các ngày trước hôm nay trong tháng hiện tại.",Ngày theo trình duyệt,Tất cả ngày đã qua trong tháng bị khóa.,Pass,23/23 ngày đã qua có trạng thái khóa.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-09.png,booking-ui.spec.ts · dòng 3
+BOOK-10,Chọn trùng ngày nhận và trả,Phiên khách · /room-detail/1,Negative,"1. Mở lịch, sang tháng tiếp.
+2. Bấm hai lần ngày 14.
+3. Đóng lịch và kiểm tra số đêm, tổng tiền.",14 → 14,Không cho tính một kỳ nghỉ bằng 0 đêm như một khoảng hợp lệ. Không xuất hiện giá trị âm hoặc NaN.,Blocked,14-01-2027 Trả phòng 14-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 0 nights $ 0 Cleaning fee $ 8 Total before taxes 8 · Cần quy định về đặt trong ngày.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-10.png,booking-ui.spec.ts · dòng 21 · Chờ tiêu chí
+BOOK-11,Chọn ngày theo thứ tự ngược,Phiên khách · /room-detail/1,Boundary,"1. Sang tháng tiếp.
+2. Bấm 18 rồi 15.
+3. Đóng lịch và xem kết quả.",18 → 15,"Ngày trả sau ngày nhận, khoảng 15–18 là 3 đêm.",Pass,15-01-2027 Trả phòng 18-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 3 nights $ 84 Cleaning fee $ 8 Total before taxes 92,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-11.png,booking-ui.spec.ts · dòng 32
+BOOK-12,Tính tiền phòng và tổng trước thuế,Phiên khách · /room-detail/1,Happy Path,"1. Chọn 10–13 tháng kế.
+2. Nhân đơn giá với số đêm.
+3. Cộng phí vệ sinh và so với tổng.","Phòng 1, 3 đêm, 1 khách",Tiền phòng = giá × 3. Tổng trước thuế bằng tiền phòng cộng phí vệ sinh.,Pass,$28 × 3 = $84. Phí $8. Tổng trên UI $92.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-12.png,booking-ui.spec.ts · dòng 41
+BOOK-13,Mở lịch từ ô Trả phòng,Phiên khách · /room-detail/1,UI,"1. Bấm Trả phòng.
+2. Kiểm tra hộp chọn ngày.",Ngày trả mặc định,Có cách điều chỉnh ngày trả. Xác nhận ô Trả phòng có được thiết kế để mở lịch riêng.,Blocked,Bấm Trả phòng không hiện lịch. Có thể đổi cả hai ngày qua Nhận phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-13.png,booking-ui.spec.ts · dòng 59 · Chờ tiêu chí
+BOOK-14,Giữ ngày và khách từ kết quả sang chi tiết,Phiên khách · /,Happy Path,"1. Chọn Hồ Chí Minh, 10–13 tháng kế, 2 khách.
+2. Tìm.
+3. Mở phòng
+1. 4. Đọc thông tin đặt.","2 khách, 3 đêm","Chi tiết giữ ngày nhận, ngày trả và 2 khách.",Fail,"Tìm 10-01-2027 → 13-01-2027, 2 khách. Chi tiết 25-12-2026 Trả phòng 01-01-2027 Khách – 2 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 7 nights $ 196 Cleaning fee $ 8 Total before taxes 204",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Cao,BOOK-14.png,booking-ui.spec.ts · dòng 72 · Đã tái hiện
+BOOK-18,Đóng lịch khi chưa chọn ngày,Phiên khách · /room-detail/1,Navigation,"1. Ghi ngày nhận, trả.
+2. Mở lịch và bấm Esc.
+3. So sánh thông tin đặt.",Không chọn ngày,"Đóng hộp lịch, giữ ngày, khách và giá dự kiến.",Pass,Giữ nguyên. 25-12-2026 Trả phòng 01-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 7 nights $ 196 Cleaning fee $ 8 Total before taxes 204,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-18.png,booking-ui.spec.ts · dòng 118
+VAL-01,Đặt đúng một đêm qua giao thừa,Phiên khách · /room-detail/1,Boundary,"1. Mở lịch.
+2. Chọn 31/12.
+3. Sang tháng 1, chọn ngày
+1. 4. Đóng lịch, kiểm tra tiền.","31/12/2026 – 01/01/2027, phòng 1","Tính 1 đêm, tiền phòng $28 cộng phí $8 là $36.",Pass,31-12-2026 Trả phòng 01-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 1 nights $ 28 Cleaning fee $ 8 Total before taxes 36,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-01.png,validation-ui.spec.ts · dòng 3
+VAL-02,Ngày cuối tháng 2 năm thường,Phiên khách · /room-detail/1,Boundary,"1. Chuyển đến tháng 2/2027.
+2. Đếm các ô thuộc tháng và kiểm tra ngày 29.
+3. Chọn 27–28 rồi đối chiếu số đêm.",Tháng 2/2027,"Tháng có 28 ngày, ngày 29 không chọn được trong tháng và khoảng đã chọn là 1 đêm.",Pass,"28 ô ngày, 0 ô ngày 29 hợp lệ. 27-02-2027 Trả phòng 28-02-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 1 nights $ 28 Cleaning fee $ 8 Total before taxes 36",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-02.png,validation-ui.spec.ts · dòng 24
+VAL-03,Giữ số khách khi đổi ngày đặt,Phiên khách · /room-detail/1,Validation,"1. Tăng từ 1 lên 3 khách.
+2. Chọn 17–19 tháng tới.
+3. Đóng lịch, kiểm tra số khách và số đêm.","3 khách, 2 đêm","Giữ 3 khách, ngày 17–19 và 2 đêm.",Pass,17-01-2027 Trả phòng 19-01-2027 Khách – 3 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 2 nights $ 56 Cleaning fee $ 8 Total before taxes 64,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-03.png,validation-ui.spec.ts · dòng 48
+VAL-04,Áp dụng giới hạn riêng cho phòng 10,Phiên khách · /rooms/ha-noi,Boundary,"1. Đọc sức chứa trên thẻ 10 rồi mở phòng.
+2. Tăng tới 2, bấm + thêm lần nữa.
+3. Giảm một lần.",Phòng 10 · Hà Nội · 2 khách,"Dừng tại 2, sau đó giảm được về 1.",Pass,"Giới hạn trên thẻ 2. Sau lần tăng vượt biên 2 khách, sau khi giảm 1 khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-04.png,validation-ui.spec.ts · dòng 64
+VAL-05,Giới hạn ngày quá khứ ở lịch đặt,Phiên khách · /room-detail/1,Validation,"1. Mở lịch đặt trên chi tiết.
+2. Chọn Yesterday.
+3. Đóng lịch, xem ngày và tiền.",Hôm qua theo giờ Việt Nam,Lịch đặt không nhận ngày trước hôm nay qua phím tắt.,Fail,Ngày quá khứ 23-12-2026. 23-12-2026 Trả phòng 23-12-2026 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 0 nights $ 0 Cleaning fee $ 8 Total before taxes 8,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Cao,VAL-05.png,validation-ui.spec.ts · dòng 93 · Đã tái hiện
+VAL-06,Đổi lại một khoảng ngày đã chọn,Phiên khách · /room-detail/1,Validation,"1. Chọn 10–15 tháng tới rồi đóng lịch.
+2. Mở lại, đổi thành 12–14 cùng tháng.
+3. Kiểm tra giá mới.","5 đêm → 2 đêm, phòng 1",Ngày mới thay cả hai mốc cũ. Tổng giảm từ $148 xuống $64.,Pass,Tổng cũ 148. Lần hai 12-01-2027 Trả phòng 14-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 2 nights $ 56 Cleaning fee $ 8 Total before taxes 64,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-06.png,validation-ui.spec.ts · dòng 113
+VAL-08,Lịch đặt phòng trên màn hình 390 px,Phiên khách · /room-detail/1,UI,"1. Mở lịch.
+2. Đưa lịch vào tầm nhìn.
+3. Đo vị trí nút tháng kế, kiểm tra có thể cuộn đến nút.",390 × 844,Nút chuyển tháng nằm trong vùng nhìn thấy hoặc có thể cuộn ngang tới nút.,Pass,"Tâm nút tháng sau (333, 343) px. Nút nhận thao tác.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,VAL-08.png,validation-ui.spec.ts · dòng 142

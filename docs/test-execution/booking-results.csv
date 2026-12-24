@@ -1,0 +1,62 @@
+Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
+BOOK-01,Tăng và giảm số khách trong khu vực đặt phòng,Mở chi tiết phòng mẫu · /room-detail/1,Happy Path,"1. Kiểm tra số khách mặc định.
+2. Bấm +.
+3. Bấm –.",1 → 2 → 1 khách,"Số khách lần lượt là 1, 2 và 1.",Pass,Số khách lần lượt hiển thị 1 → 2 → 1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-01.png,booking.spec.ts · dòng 11
+BOOK-02,Khách chưa đăng nhập được nhắc khi đặt phòng,Mở chi tiết phòng mẫu trong phiên khách · /room-detail/1,Validation,1. Bấm Đặt phòng.,Ngày và khách mặc định,Hiển thị “Vui lòng đăng nhập để tiếp tục đặt phòng.”,Pass,Thấy “Vui lòng đăng nhập để tiếp tục đặt phòng.”,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-02.png,booking.spec.ts · dòng 25
+BOOK-03,Không giảm số khách xuống dưới một,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Xác nhận số khách bằng
+1. 2. Bấm –.",1 khách,Số khách giữ nguyên 1 và hiện cảnh báo tối thiểu.,Pass,"Vẫn 1 khách, hiện “Phải có tối thiểu 1 khách!”.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-03.png,booking.spec.ts · dòng 40
+BOOK-04,Có thể mở lịch chọn ngày từ chi tiết phòng,Mở chi tiết phòng mẫu · /room-detail/1,Smoke,1. Bấm Nhận phòng.,Trường Nhận phòng,Hộp thoại lịch chọn ngày xuất hiện.,Pass,Hộp thoại chọn ngày xuất hiện sau khi bấm Nhận phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-04.png,booking.spec.ts · dòng 51
+BOOK-05,Xác nhận tạo đặt phòng thành công,"Phiên test đã đăng nhập, chỉ tạo đúng 1 lượt",Happy Path,"1. Chọn đúng 1 đêm và 1 khách.
+2. Bấm Đặt phòng, đối chiếu phòng và ngày.
+3. Xác nhận đúng 1 lần khi khớp.",Phòng 1 · 1 khách · 25–26/12/2026,"Khi được phép xác nhận, UI báo thành công và đóng hộp thoại.",Skipped,Playwright bỏ qua trước khi thao tác. Chưa cấu hình phiên test và không bật tạo lượt đặt phòng.,Chromium · Windows · Đã tắt ghi dữ liệu,,logs/run.log,booking-write.spec.ts · dòng 10 · Tắt ghi dữ liệu
+BOOK-06,Không tăng số khách vượt sức chứa của phòng,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Tăng số khách lên
+3. 2. Bấm + thêm một lần.",Sức chứa 3 khách,Số khách giữ nguyên 3.,Pass,"Tăng tới 3, bấm + thêm một lần vẫn 3 khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-06.png,booking.spec.ts · dòng 58
+BOOK-07,Lịch không lùi trước tháng có ngày đặt hợp lệ,Mở chi tiết phòng mẫu · /room-detail/1,Boundary,"1. Bấm Nhận phòng.
+2. Bấm lùi tháng để về tháng hiện tại.
+3. Bấm lùi thêm một lần.",Tháng hiện tại theo ngày trình duyệt,Lịch vẫn ở tháng hiện tại và không lùi sang tháng đã qua.,Pass,"Sau hai lượt bấm lùi, lịch vẫn ở tháng 12/2026.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-07.png,booking.spec.ts · dòng 71
+BOOK-08,Đổi ngày nhận và trả phòng rồi kiểm tra số đêm,Mở chi tiết phòng mẫu · /room-detail/1,Happy Path,"1. Mở lịch nhận phòng.
+2. Chuyển sang tháng tiếp theo.
+3. Chọn ngày 10 rồi ngày 12.
+4. Đóng lịch.",Ngày 10 và 12 của tháng tiếp theo,"Hiện đúng ngày nhận và trả phòng, số đêm là 2.",Pass,"Ngày 10 và 12 của tháng đã chọn hiển thị đúng, có dòng X 2 nights.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-08.png,booking.spec.ts · dòng 88
+BOOK-09,Chặn ngày nhận trong quá khứ,Phiên khách · /room-detail/1,Validation,"1. Mở Nhận phòng.
+2. Xem trạng thái các ngày trước hôm nay trong tháng hiện tại.",Ngày theo trình duyệt,Tất cả ngày đã qua trong tháng bị khóa.,Pass,23/23 ngày đã qua có trạng thái khóa.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-09.png,booking-ui.spec.ts · dòng 3
+BOOK-10,Chọn trùng ngày nhận và trả,Phiên khách · /room-detail/1,Negative,"1. Mở lịch, sang tháng tiếp.
+2. Bấm hai lần ngày 14.
+3. Đóng lịch và kiểm tra số đêm, tổng tiền.",14 → 14,Không cho tính một kỳ nghỉ bằng 0 đêm như một khoảng hợp lệ. Không xuất hiện giá trị âm hoặc NaN.,Blocked,14-01-2027 Trả phòng 14-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 0 nights $ 0 Cleaning fee $ 8 Total before taxes 8 · Cần quy định về đặt trong ngày.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-10.png,booking-ui.spec.ts · dòng 21 · Chờ tiêu chí
+BOOK-11,Chọn ngày theo thứ tự ngược,Phiên khách · /room-detail/1,Boundary,"1. Sang tháng tiếp.
+2. Bấm 18 rồi 15.
+3. Đóng lịch và xem kết quả.",18 → 15,"Ngày trả sau ngày nhận, khoảng 15–18 là 3 đêm.",Pass,15-01-2027 Trả phòng 18-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 3 nights $ 84 Cleaning fee $ 8 Total before taxes 92,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-11.png,booking-ui.spec.ts · dòng 32
+BOOK-12,Tính tiền phòng và tổng trước thuế,Phiên khách · /room-detail/1,Happy Path,"1. Chọn 10–13 tháng kế.
+2. Nhân đơn giá với số đêm.
+3. Cộng phí vệ sinh và so với tổng.","Phòng 1, 3 đêm, 1 khách",Tiền phòng = giá × 3. Tổng trước thuế bằng tiền phòng cộng phí vệ sinh.,Pass,$28 × 3 = $84. Phí $8. Tổng trên UI $92.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-12.png,booking-ui.spec.ts · dòng 41
+BOOK-13,Mở lịch từ ô Trả phòng,Phiên khách · /room-detail/1,UI,"1. Bấm Trả phòng.
+2. Kiểm tra hộp chọn ngày.",Ngày trả mặc định,Có cách điều chỉnh ngày trả. Xác nhận ô Trả phòng có được thiết kế để mở lịch riêng.,Blocked,Bấm Trả phòng không hiện lịch. Có thể đổi cả hai ngày qua Nhận phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-13.png,booking-ui.spec.ts · dòng 59 · Chờ tiêu chí
+BOOK-14,Giữ ngày và khách từ kết quả sang chi tiết,Phiên khách · /,Happy Path,"1. Chọn Hồ Chí Minh, 10–13 tháng kế, 2 khách.
+2. Tìm.
+3. Mở phòng
+1. 4. Đọc thông tin đặt.","2 khách, 3 đêm","Chi tiết giữ ngày nhận, ngày trả và 2 khách.",Fail,"Tìm 10-01-2027 → 13-01-2027, 2 khách. Chi tiết 25-12-2026 Trả phòng 01-01-2027 Khách – 2 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 7 nights $ 196 Cleaning fee $ 8 Total before taxes 204",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Cao,BOOK-14.png,booking-ui.spec.ts · dòng 72 · Đã tái hiện
+BOOK-18,Đóng lịch khi chưa chọn ngày,Phiên khách · /room-detail/1,Navigation,"1. Ghi ngày nhận, trả.
+2. Mở lịch và bấm Esc.
+3. So sánh thông tin đặt.",Không chọn ngày,"Đóng hộp lịch, giữ ngày, khách và giá dự kiến.",Pass,Giữ nguyên. 25-12-2026 Trả phòng 01-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 7 nights $ 196 Cleaning fee $ 8 Total before taxes 204,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,BOOK-18.png,booking-ui.spec.ts · dòng 118
+VAL-01,Đặt đúng một đêm qua giao thừa,Phiên khách · /room-detail/1,Boundary,"1. Mở lịch.
+2. Chọn 31/12.
+3. Sang tháng 1, chọn ngày
+1. 4. Đóng lịch, kiểm tra tiền.","31/12/2026 – 01/01/2027, phòng 1","Tính 1 đêm, tiền phòng $28 cộng phí $8 là $36.",Pass,31-12-2026 Trả phòng 01-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 1 nights $ 28 Cleaning fee $ 8 Total before taxes 36,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-01.png,validation-ui.spec.ts · dòng 3
+VAL-02,Ngày cuối tháng 2 năm thường,Phiên khách · /room-detail/1,Boundary,"1. Chuyển đến tháng 2/2027.
+2. Đếm các ô thuộc tháng và kiểm tra ngày 29.
+3. Chọn 27–28 rồi đối chiếu số đêm.",Tháng 2/2027,"Tháng có 28 ngày, ngày 29 không chọn được trong tháng và khoảng đã chọn là 1 đêm.",Pass,"28 ô ngày, 0 ô ngày 29 hợp lệ. 27-02-2027 Trả phòng 28-02-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 1 nights $ 28 Cleaning fee $ 8 Total before taxes 36",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-02.png,validation-ui.spec.ts · dòng 24
+VAL-03,Giữ số khách khi đổi ngày đặt,Phiên khách · /room-detail/1,Validation,"1. Tăng từ 1 lên 3 khách.
+2. Chọn 17–19 tháng tới.
+3. Đóng lịch, kiểm tra số khách và số đêm.","3 khách, 2 đêm","Giữ 3 khách, ngày 17–19 và 2 đêm.",Pass,17-01-2027 Trả phòng 19-01-2027 Khách – 3 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 2 nights $ 56 Cleaning fee $ 8 Total before taxes 64,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-03.png,validation-ui.spec.ts · dòng 48
+VAL-04,Áp dụng giới hạn riêng cho phòng 10,Phiên khách · /rooms/ha-noi,Boundary,"1. Đọc sức chứa trên thẻ 10 rồi mở phòng.
+2. Tăng tới 2, bấm + thêm lần nữa.
+3. Giảm một lần.",Phòng 10 · Hà Nội · 2 khách,"Dừng tại 2, sau đó giảm được về 1.",Pass,"Giới hạn trên thẻ 2. Sau lần tăng vượt biên 2 khách, sau khi giảm 1 khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-04.png,validation-ui.spec.ts · dòng 64
+VAL-05,Giới hạn ngày quá khứ ở lịch đặt,Phiên khách · /room-detail/1,Validation,"1. Mở lịch đặt trên chi tiết.
+2. Chọn Yesterday.
+3. Đóng lịch, xem ngày và tiền.",Hôm qua theo giờ Việt Nam,Lịch đặt không nhận ngày trước hôm nay qua phím tắt.,Fail,Ngày quá khứ 23-12-2026. 23-12-2026 Trả phòng 23-12-2026 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 0 nights $ 0 Cleaning fee $ 8 Total before taxes 8,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Cao,VAL-05.png,validation-ui.spec.ts · dòng 93 · Đã tái hiện
+VAL-06,Đổi lại một khoảng ngày đã chọn,Phiên khách · /room-detail/1,Validation,"1. Chọn 10–15 tháng tới rồi đóng lịch.
+2. Mở lại, đổi thành 12–14 cùng tháng.
+3. Kiểm tra giá mới.","5 đêm → 2 đêm, phòng 1",Ngày mới thay cả hai mốc cũ. Tổng giảm từ $148 xuống $64.,Pass,Tổng cũ 148. Lần hai 12-01-2027 Trả phòng 14-01-2027 Khách – 1 khách + Đặt phòng Bạn vẫn chưa bị trừ tiền $28 X 2 nights $ 56 Cleaning fee $ 8 Total before taxes 64,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,VAL-06.png,validation-ui.spec.ts · dòng 113
+VAL-08,Lịch đặt phòng trên màn hình 390 px,Phiên khách · /room-detail/1,UI,"1. Mở lịch.
+2. Đưa lịch vào tầm nhìn.
+3. Đo vị trí nút tháng kế, kiểm tra có thể cuộn đến nút.",390 × 844,Nút chuyển tháng nằm trong vùng nhìn thấy hoặc có thể cuộn ngang tới nút.,Pass,"Tâm nút tháng sau (333, 343) px. Nút nhận thao tác.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,VAL-08.png,validation-ui.spec.ts · dòng 142

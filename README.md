@@ -95,6 +95,8 @@ Mỗi Page Object quản lý locator và các thao tác tương ứng với tran
 
 `fixtures/base-test.ts` mở rộng Playwright Test Fixture và cung cấp các Page Objects cho Test Scripts.
 
+`fixtures/ui-test.ts` kế thừa fixture gốc cho 68 ca mở rộng. Mỗi ca có trang riêng và dùng cấu hình trình duyệt của Playwright. Fixture chặn các yêu cầu ngoài GET, HEAD và OPTIONS để tránh ghi dữ liệu trong phiên khách.
+
 ### Data-Driven Testing
 
 Dữ liệu kiểm thử được quản lý tại:
@@ -114,10 +116,15 @@ demo5-playwright/
 ├── docs/
 │   ├── test-cases.csv
 │   └── test-execution/
-│       └── home-results.csv
+│       ├── home-results.csv
+│       ├── search-results.csv
+│       ├── room-list-results.csv
+│       ├── room-detail-results.csv
+│       └── booking-results.csv
 │
 ├── fixtures/
-│   └── base-test.ts
+│   ├── base-test.ts
+│   └── ui-test.ts
 │
 ├── pages/
 │   ├── HomePage.ts
@@ -130,7 +137,14 @@ demo5-playwright/
 ├── tests/
 │   ├── booking.spec.ts
 │   ├── booking-write.spec.ts
-│   └── rooms.spec.ts
+│   ├── rooms.spec.ts
+│   ├── home-ui.spec.ts
+│   ├── search-ui.spec.ts
+│   ├── room-list-ui.spec.ts
+│   ├── room-detail-ui.spec.ts
+│   ├── booking-ui.spec.ts
+│   ├── responsive-ui.spec.ts
+│   └── validation-ui.spec.ts
 │
 ├── playwright.config.ts
 ├── package.json
@@ -168,11 +182,15 @@ npx playwright install chromium
 npm run typecheck
 ```
 
-### Run All Tests
+### Kiểm tra danh sách và chạy 84 ca
+
+`npm test -- --list` liệt kê 84 mã trong 10 file. Lệnh sau chạy cả bộ. Giữ `ENABLE_BOOKING_WRITE=false` khi chạy ở chế độ an toàn.
 
 ```powershell
 npm test
 ```
+
+Playwright trả mã thoát khác 0 nếu phát hiện lỗi. Mở báo cáo để phân biệt lỗi giao diện với lỗi môi trường. Kết quả trực tiếp ở `playwright-report/index.html` và `test-results/results.json`. Bảng CSV ghi nhận lượt nộp và không bị ghi đè khi chạy lại.
 
 ### Run Smoke Tests
 
@@ -208,7 +226,7 @@ Ví dụ:
 await expect(detail.guestCount).toHaveText(/^2\s+khách$/i);
 ```
 
-Không sử dụng hard-sleep để chờ giao diện trong các kịch bản trên.
+Các ca ưu tiên chờ locator, nội dung và trạng thái hiển thị. Một số ca còn dùng khoảng quan sát cố định cho hiệu ứng, bộ lọc và thao tác chưa có yêu cầu rõ ràng.
 
 ## 9. Logging & Reporting
 
@@ -231,7 +249,7 @@ Playwright HTML Reporter tổng hợp kết quả của các lần chạy test.
 
 Cấu hình hiện tại:
 
-- Screenshot: `only-on-failure`
+- Screenshot mặc định dùng `only-on-failure`. Đặt `CAPTURE_ALL=true` để chụp cả ca đạt.
 - Trace: `retain-on-failure`
 
 Các bằng chứng được lưu trong thư mục kết quả kiểm thử của Playwright.
@@ -258,42 +276,26 @@ Bảng Test Case chính thức gồm các thông tin:
 - Attachments
 - Notes
 
-### Home Execution Evidence
+### Kết quả theo nhóm
 
-`docs/test-execution/home-results.csv`
+`docs/test-cases.csv` chứa 84 mã duy nhất. Năm tệp trong `docs/test-execution/` là các phần trích từ bảng tổng, giữ nguyên 13 cột. Khi nhập vào Google Sheets, dùng bảng tổng hoặc năm tệp theo nhóm để tránh đếm trùng. Cột Attachments dùng tên ảnh theo mã ca. Xem ảnh theo ID trong trang tra cứu của gói hoặc nhấp liên kết từ Excel sau khi giải nén.
 
-Lưu kết quả khảo sát và kiểm thử thực tế của module Home, City, Navigation và Responsive Testing.
+## 11. Kết quả kiểm thử UI ngày 24/12/2026
 
-Có thể mở CSV bằng Google Sheets thông qua:
+| Tệp | Nhóm | Tổng | Pass | Fail | Blocked | Skipped |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| home-results.csv | Trang chủ | 19 | 18 | 0 | 1 | 0 |
+| search-results.csv | Tìm kiếm | 22 | 14 | 3 | 5 | 0 |
+| room-list-results.csv | Danh sách | 7 | 5 | 1 | 1 | 0 |
+| room-detail-results.csv | Chi tiết | 14 | 10 | 2 | 2 | 0 |
+| booking-results.csv | Đặt phòng | 22 | 17 | 2 | 2 | 1 |
+| **Tổng** | | **84** | **64** | **8** | **11** | **1** |
 
-**File → Import → Upload**
+Cả 84 ca cùng chạy qua `npm test` bằng Playwright Test, bao gồm 16 ca ban đầu và 68 ca đã tích hợp. Lượt ghi nhận trên Chromium bật CAPTURE_ALL và dùng 3 worker. TypeScript kiểm tra thành công.
 
-## 11. Test Execution Results
-
-Theo các báo cáo thực thi đã ghi nhận:
-
-**Playwright Automated Test Run**
-
-| Result  | Count |
-| ------- | ----: |
-| Passed  |    15 |
-| Failed  |     0 |
-| Skipped |     1 |
-| Total   |    16 |
-
-Execution time: 49.5 seconds.
-
-TypeScript typecheck completed without reported errors.
-
-**Home UI Testing**
-
-| Result  | Count |
-| ------- | ----: |
-| Passed  |    18 |
-| Blocked |     1 |
-| Total   |    19 |
-
-Lưu ý: Hai nguồn kết quả là các lần kiểm thử riêng biệt. Các Test Case ID trùng nhau được đối chiếu khi tổng hợp, không cộng trùng để tạo số liệu coverage.
+- Playwright ghi nhận 64 passed, 8 failed và 12 skipped. Trong nhóm skipped, 11 ca đã thao tác và ghi quan sát với nhãn `Blocked` trước khi dừng chờ tiêu chí. Chỉ BOOK-05 bỏ qua từ đầu để tránh tạo đặt phòng ngoài phạm vi được duyệt.
+- 72/84 ca có kết luận (85,7%). Trong đó 64/72 đạt (88,9%). Đây là tỷ lệ theo số ca. SRC-09 và SRC-12 cùng phát hiện lỗi chọn nhanh ngày quá khứ khi tìm kiếm nên 8 ca Fail tương ứng 7 vấn đề.
+- Báo cáo ở thư mục `report/` của gói nộp giữ nguyên kết quả và ảnh của lần chạy này. Mở `index.html` ở thư mục gốc để lọc theo ID, xem từng ảnh và đối chiếu với bảng Excel. HTML Report cho phép tìm theo cùng ID.
 
 ## 12. Booking Write Test
 
@@ -319,7 +321,15 @@ Không commit `.env`, storageState hoặc thông tin tài khoản lên GitHub.
 
 Các phần việc của thành viên khác được quản lý và trình bày riêng.
 
-## 14. Conclusion
+## 14. Kịch bản demo ngắn
+
+1. Mở `index.html` trong thư mục đã giải nén. Lọc theo trạng thái hoặc tìm mã ca. Dùng tab Phạm vi trong Excel để giải thích cách đối chiếu chức năng và mã kiểm thử.
+2. Trong thư mục `demo5-playwright`, chạy `npm test -- --list --reporter=list` để đếm mã, sau đó chạy `npm test -- --grep "@smoke" --headed` để trình bày cách dùng chung kịch bản với bốn bộ dữ liệu.
+3. Mở `tests/booking.spec.ts`, giải thích fixture cấp đối tượng trang cho BOOK-01. Dùng `npm test -- --grep "BOOK-01" --headed` để minh họa tăng và giảm số khách.
+4. Trong báo cáo đã đóng gói, tìm BOOK-14. So sánh ngày tìm kiếm và ngày trên thẻ đặt phòng. Phân biệt ca có sai lệch, ca thiếu tiêu chí và ca tắt ghi dữ liệu.
+5. Báo cáo đóng gói lưu kết quả lúc nộp. `npm run report` trong dự án mở báo cáo của lần chạy mới nhất. Nếu mạng chậm khi bảo vệ, dùng ảnh và nhật ký đã đóng gói.
+
+## 15. Conclusion
 
 Dự án tập trung xây dựng bộ UI Automation Framework bằng Playwright và TypeScript cho Airbnb Demo 5.
 

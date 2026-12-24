@@ -1,9 +1,16 @@
-import type { Reporter, TestCase, TestResult, TestStep } from '@playwright/test/reporter';
+import type { Reporter, TestCase, TestResult } from '@playwright/test/reporter';
 
 export default class StepReporter implements Reporter {
-  onStepEnd(test: TestCase, _result: TestResult, step: TestStep) {
-    if (step.category === 'test.step') {
-      console.log(`[${step.error ? 'FAIL' : 'OK'}] ${test.title} | ${step.title} (${step.duration} ms)`);
+  onTestEnd(test: TestCase, result: TestResult) {
+    const blocked = result.annotations.find(item => item.type === 'Blocked');
+    const skipped = blocked ? 'BLOCKED' : 'SKIP';
+    for (const step of result.steps.filter(item => item.category === 'test.step')) {
+      const label = !step.error ? 'OK' : result.status === 'skipped' ? skipped : 'FAIL';
+      console.log(`[${label}] ${test.title} | ${step.title} (${step.duration} ms)`);
+    }
+    if (result.status === 'skipped') {
+      const reason = blocked ?? result.annotations.find(item => item.type === 'skip');
+      console.log(`[${skipped}] ${test.title} | ${reason?.description ?? 'Bỏ qua'}`);
     }
   }
 }

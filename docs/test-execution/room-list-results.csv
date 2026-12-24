@@ -1,0 +1,22 @@
+Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
+LIST-01,Đối chiếu số lượng và địa điểm,Phiên khách · /rooms/ho-chi-minh,UI,"1. Đọc số lượng trên tiêu đề.
+2. Đếm thẻ phòng.
+3. So sánh địa điểm từng thẻ.","Hồ Chí Minh, mặc định","Số thẻ bằng tiêu đề, đúng thành phố.",Pass,"Tiêu đề 125, hiển thị 125 thẻ. Sai địa điểm 0.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-01.png,room-list-ui.spec.ts · dòng 3
+LIST-02,Thẻ phòng và vùng bản đồ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Xem thẻ phòng
+1. 2. Kiểm tra thông tin và khung bản đồ trên desktop.",Phòng 1,"Thấy tên, sức chứa, số giường, giá theo đêm và vùng bản đồ.",Pass,Guest favorite Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh NewApt D1 - Cozy studio - NU apt - 500m Bui Vien! 3 khách • Phòng studio • 1 phòng ngủ • 1 giường • 1 phòn. Khung bản đồ hiển thị.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-02.png,room-list-ui.spec.ts · dòng 17
+LIST-03,Phản hồi nút trái tim khi chưa đăng nhập,Phiên khách · /rooms/ho-chi-minh,UI,"1. Ghi màu trái tim đầu.
+2. Bấm trái tim.
+3. Quan sát phản hồi.",Thẻ đầu tiên,Đổi trạng thái hoặc hiển thị hướng dẫn. Chưa có đặc tả lưu yêu thích.,Blocked,"rgba(0, 0, 0, 0.5) → đã rời thẻ. Đường dẫn /room-detail/1. Chưa xác định yêu cầu cho khách.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-03.png,room-list-ui.spec.ts · dòng 31 · Chờ tiêu chí
+LIST-04,Nút Guest favorite trên thẻ,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Xác định phòng đầu.
+2. Bấm Guest favorite.
+3. Ghi nhận đích.",Nhãn Guest favorite,Xác định nhãn có mở đúng chi tiết hay có hành vi riêng.,Pass,Bấm nhãn mở /room-detail/1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-04.png,room-list-ui.spec.ts · dòng 45
+LIST-05,Quay lại danh sách bằng trình duyệt,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Mở phòng
+1. 2. Dùng Back.
+3. Tìm lại phòng 1.",/room-detail/1,Về danh sách Hồ Chí Minh có lại phòng 1.,Pass,Back → /rooms/ho-chi-minh. Có phòng 1.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-05.png,room-list-ui.spec.ts · dòng 57
+LIST-06,Không còn phòng đủ sức chứa,Phiên khách · /,Negative,"1. Chọn Hà Nội.
+2. Tăng số khách lên 12.
+3. Tìm.
+4. Đọc trạng thái rỗng.","Hà Nội, 12 khách","Khi không có phòng phù hợp, có thông báo rõ ràng và không còn thẻ phòng.",Pass,Không tìm thấy phòng phù hợp cho bạn tại Ha Noi !!! · 0 thẻ.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,LIST-06.png,room-list-ui.spec.ts · dòng 72
+MOB-03,Chiều rộng danh sách trên di động,Phiên khách · /rooms/ho-chi-minh,UI,"1. Mở trang ở 390 × 844.
+2. Đo chiều rộng trang.
+3. Kiểm tra vị trí ngang của thành phần chính.",Thẻ phòng đầu,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Fail,Trang 400 px trên màn 390 px. Phạm vi ngang 20–371 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,Trung bình,MOB-03.png,responsive-ui.spec.ts · dòng 7 · Đã tái hiện

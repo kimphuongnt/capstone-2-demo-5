@@ -1,0 +1,39 @@
+Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
+MOB-04,Chiều rộng chi tiết trên di động,Phiên khách · /room-detail/1,UI,"1. Mở trang ở 390 × 844.
+2. Đo chiều rộng trang.
+3. Kiểm tra vị trí ngang của thành phần chính.",Nút Đặt phòng,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 46–345 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-04.png,responsive-ui.spec.ts · dòng 7
+REV-01,Chi tiết phòng nhắc đăng nhập để bình luận,Mở chi tiết phòng mẫu trong phiên khách · /room-detail/1,Validation,1. Xem khu vực Bình luận.,Phiên khách,Hiển thị “Cần đăng nhập để bình luận”.,Pass,Thấy “Cần đăng nhập để bình luận”.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,REV-01.png,booking.spec.ts · dòng 34
+REV-02,Ngày hiển thị của bình luận,Phiên khách · /room-detail/1,Validation,"1. Đợi danh sách bình luận tải.
+2. Tìm chuỗi Invalid date trong các bình luận.
+3. Cuộn tới lần đầu nếu có.",Bình luận công khai phòng 1,Không hiện chuỗi lỗi Invalid date cho người xem.,Fail,Tìm thấy 119 lần “Invalid date” trong khu vực bình luận.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,REV-02.png,room-detail-ui.spec.ts · dòng 127 · Đã tái hiện
+ROOM-01,Mở đúng phòng đã chọn từ danh sách,Phòng mẫu xuất hiện trong danh sách Hồ Chí Minh,Happy Path,"1. Mở Toàn bộ nhà.
+2. Bấm phòng 1 từ danh sách Hồ Chí Minh.",NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,"Mở /room-detail/1, thấy tên phòng tương ứng và nút Đặt phòng.",Pass,Mở /room-detail/1. Thấy tiêu đề đúng phòng 1 và nút Đặt phòng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-01.png,rooms.spec.ts · dòng 22
+ROOM-02,Thông tin phòng khớp với thẻ,Phiên khách · /rooms/ho-chi-minh,UI,"1. Đọc giá và sức chứa phòng
+1. 2. Mở chi tiết, so sánh.",Phòng 1,Giá mỗi đêm và số khách bằng giá trị trên thẻ.,Pass,Thẻ $28 · 3 khách. Chi tiết $28 · 3 khách.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-02.png,room-detail-ui.spec.ts · dòng 3
+ROOM-03,Xem trước và đóng ảnh,Phiên khách · /room-detail/1,Happy Path,"1. Bấm ảnh đầu trong bộ ảnh.
+2. Kiểm tra ảnh lớn.
+3. Nhấn Esc.",Ảnh đầu tiên,Ảnh lớn tải được và đóng bằng Esc.,Pass,Chiều rộng ảnh gốc 1377 px. Đã đóng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-03.png,room-detail-ui.spec.ts · dòng 27
+ROOM-04,Quay lại theo liên kết thành phố,Phiên khách · /room-detail/1,Navigation,"1. Bấm liên kết vị trí dưới tên phòng.
+2. Xem địa điểm trên danh sách.","Hồ Chí Minh, Việt Nam",Mở lại danh sách Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-04.png,room-detail-ui.spec.ts · dòng 46
+ROOM-05,Thu gọn tiện nghi phòng,Phiên khách · /room-detail/1,UI,"1. Đếm tiện nghi.
+2. Bấm Ẩn bớt tiện nghi.
+3. Kiểm tra danh sách và nhãn.","Wifi, Tivi, Bãi đỗ xe, Bàn ủi, Hồ bơi, Máy giặt",Bấm ẩn làm giảm số mục hoặc chuyển nút sang mở rộng.,Fail,6 → 6 mục. Nhãn vẫn là “Ẩn bớt tiện nghi”.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,Thấp,ROOM-05.png,room-detail-ui.spec.ts · dòng 59 · Đã tái hiện
+ROOM-06,Dịch mô tả phòng,Phiên khách · /room-detail/1,UI,"1. Xem mô tả.
+2. Bấm Dịch sang tiếng Anh.
+3. Kiểm tra thay đổi.","Phòng 1, tiếng Việt",Nội dung chuyển sang tiếng Anh hoặc hiển thị phản hồi xử lý.,Blocked,"Nhãn và mô tả vẫn bằng tiếng Việt sau 2,3 giây. Chưa xác nhận hỗ trợ dịch.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-06.png,room-detail-ui.spec.ts · dòng 86 · Chờ tiêu chí
+ROOM-07,Kiểm tra hai liên kết Hiển thị thêm,Phiên khách · /room-detail/1,UI,"1. Bấm Hiển thị thêm tại Vệ sinh tăng cường.
+2. Nhấn Esc.
+3. Làm tương tự ở phần mô tả.",Hai nhãn Hiển thị thêm,Có nội dung mở rộng hoặc hộp thoại. Xác minh yêu cầu cho demo.,Blocked,1/2 thao tác thay đổi văn bản hoặc hiện hộp thoại. Cần xác nhận nội dung mở rộng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-07.png,room-detail-ui.spec.ts · dòng 105 · Chờ tiêu chí
+ROOM-08,Chọn đúng hai phòng trùng tên,Phiên khách · /rooms/ha-noi,Validation,"1. Đối chiếu hai thẻ 11 và 12 cùng tên.
+2. Mở lần lượt, trở về sau phòng 11.
+3. So sánh mã, tiêu đề và giá mỗi phòng.",Hà Nội · phòng 11 và 12,Chi tiết có đúng mã và giá tương ứng dù tên trùng nhau.,Pass,"/room-detail/11 · thẻ $15, chi tiết $15
+/room-detail/12 · thẻ $18, chi tiết $18",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-08.png,room-detail-ui.spec.ts · dòng 152
+ROOM-09,Phóng to và thu nhỏ ảnh,Phiên khách · /room-detail/1,UI,"1. Mở hình đầu.
+2. Bấm phóng to, đo chiều rộng.
+3. Bấm thu nhỏ, đo lại.",Ảnh chính phòng 1,Ảnh rộng hơn sau khi phóng to và trở lại kích thước đầu khi thu nhỏ.,Pass,1377 → 2066 → 1377 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-09.png,room-detail-ui.spec.ts · dòng 184
+ROOM-10,Xoay ảnh và đóng bằng nút X,Phiên khách · /room-detail/1,UI,"1. Mở ảnh.
+2. Xoay phải.
+3. Kiểm tra chiều và bấm X.","Ảnh phòng 1, xoay 90°",Chiều rộng và chiều cao hoán đổi. Nút đóng đưa về đúng phòng.,Pass,1377×477 → 477×1377 px. Đã đóng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-10.png,room-detail-ui.spec.ts · dòng 203
+ROOM-11,Tải lại trực tiếp trang chi tiết Hà Nội,Phiên khách · /rooms/ha-noi,Navigation,"1. Bấm phòng 10.
+2. Tải lại trang.
+3. Đối chiếu tiêu đề, vị trí và nút đặt.","Phòng 10, Hà Nội",Giữ đúng phòng sau khi tải lại và có thể mở khu vực đặt phòng.,Pass,"/room-detail/10 · Hanoi Old Quarter Homestay - Unique Railway View. Hà Nội ✓, nút đặt ✓.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,ROOM-11.png,room-detail-ui.spec.ts · dòng 226

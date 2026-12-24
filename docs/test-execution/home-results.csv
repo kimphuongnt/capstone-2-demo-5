@@ -1,50 +1,50 @@
 Test Case ID,Title,Pre-Conditions,Category,Test Steps,Test Data,Expected Results,Execution Status,Actual Results,Test Environment,Bug Priority,Attachments,Notes
 CITY-01,Mở thẻ điểm đến Hồ Chí Minh,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hồ Chí Minh,Đến /rooms/ho-chi-minh và thấy phòng tại Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh • NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-01.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hồ Chí Minh,Đến /rooms/ho-chi-minh và thấy phòng tại Hồ Chí Minh.,Pass,/rooms/ho-chi-minh · Toàn bộ căn hộ dịch vụ tại Hồ Chí Minh • NewApt D1 - Cozy studio - NU apt - 500m Bui Vien!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-01.png,home-ui.spec.ts · dòng 118
 CITY-02,Mở thẻ điểm đến Cần Thơ,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Cần Thơ,Đến /rooms/can-tho và thấy phòng tại Cần Thơ.,Pass,/rooms/can-tho · Toàn bộ căn hộ dịch vụ tại Cần Thơ • Closer home!!!!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-02.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Cần Thơ,Đến /rooms/can-tho và thấy phòng tại Cần Thơ.,Pass,/rooms/can-tho · Toàn bộ căn hộ dịch vụ tại Cần Thơ • Closer home!!!!,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-02.png,home-ui.spec.ts · dòng 118
 CITY-03,Mở thẻ điểm đến Nha Trang,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Nha Trang,Đến /rooms/nha-trang và thấy phòng tại Nha Trang.,Pass,/rooms/nha-trang · Toàn bộ căn hộ dịch vụ tại Nha Trang • Near Hon Chong-Quiet Seaview Studio to beach,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-03.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Nha Trang,Đến /rooms/nha-trang và thấy phòng tại Nha Trang.,Pass,/rooms/nha-trang · Toàn bộ căn hộ dịch vụ tại Nha Trang • Near Hon Chong-Quiet Seaview Studio to beach,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-03.png,home-ui.spec.ts · dòng 118
 CITY-04,Mở thẻ điểm đến Hà Nội,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hà Nội,Đến /rooms/ha-noi và thấy phòng tại Hà Nội.,Pass,/rooms/ha-noi · Toàn bộ căn hộ dịch vụ tại Hà Nội • Hanoi Old Quarter Homestay - Unique Railway View,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-04.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Hà Nội,Đến /rooms/ha-noi và thấy phòng tại Hà Nội.,Pass,/rooms/ha-noi · Toàn bộ căn hộ dịch vụ tại Hà Nội • Hanoi Old Quarter Homestay - Unique Railway View,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-04.png,home-ui.spec.ts · dòng 118
 CITY-05,Mở thẻ điểm đến Phú Quốc,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phú Quốc,Đến /rooms/phu-quoc và thấy phòng tại Phú Quốc.,Pass,/rooms/phu-quoc · Toàn bộ căn hộ dịch vụ tại Phú Quốc • Fisherman homestay (phòng 2 người - B),Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-05.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phú Quốc,Đến /rooms/phu-quoc và thấy phòng tại Phú Quốc.,Pass,/rooms/phu-quoc · Toàn bộ căn hộ dịch vụ tại Phú Quốc • Fisherman homestay (phòng 2 người - B),Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-05.png,home-ui.spec.ts · dòng 118
 CITY-06,Mở thẻ điểm đến Đà Nẵng,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Nẵng,Đến /rooms/da-nang và thấy phòng tại Đà Nẵng.,Pass,/rooms/da-nang · Toàn bộ căn hộ dịch vụ tại Đà Nẵng • Studio mới & ấm cúng | Riverside | Bên cạnh Cầu Hàn,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-06.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Nẵng,Đến /rooms/da-nang và thấy phòng tại Đà Nẵng.,Pass,/rooms/da-nang · Toàn bộ căn hộ dịch vụ tại Đà Nẵng • Studio mới & ấm cúng | Riverside | Bên cạnh Cầu Hàn,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-06.png,home-ui.spec.ts · dòng 118
 CITY-07,Mở thẻ điểm đến Đà Lạt,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Lạt,Đến /rooms/da-lat và thấy phòng tại Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt • Phòng mùa hè,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-07.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Đà Lạt,Đến /rooms/da-lat và thấy phòng tại Đà Lạt.,Pass,/rooms/da-lat · Toàn bộ căn hộ dịch vụ tại Đà Lạt • Phòng mùa hè,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-07.png,home-ui.spec.ts · dòng 118
 CITY-08,Mở thẻ điểm đến Phan Thiết,Phiên khách · /,Navigation,"1. Bấm thẻ địa điểm có thời gian lái xe.
-2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phan Thiết,Đến /rooms/phan-thiet và thấy phòng tại Phan Thiết.,Pass,/rooms/phan-thiet · Toàn bộ căn hộ dịch vụ tại Phan Thiết • Hill Lodge Mũi Né - Ngôi nhà nhỏ gần bãi biển,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-08.png,Bổ sung · UI-extended.ts
+2. Kiểm tra đường dẫn và thẻ phòng đầu.",Phan Thiết,Đến /rooms/phan-thiet và thấy phòng tại Phan Thiết.,Pass,/rooms/phan-thiet · Toàn bộ căn hộ dịch vụ tại Phan Thiết • Hill Lodge Mũi Né - Ngôi nhà nhỏ gần bãi biển,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,CITY-08.png,home-ui.spec.ts · dòng 118
 HOME-01,Hiển thị các khối chính,Phiên khách · /,Smoke,"1. Mở trang chủ.
-2. Đọc tiêu đề, thanh tìm kiếm và đếm thẻ.",1440 × 900,"Thấy Cyberbnb, Belong anywhere, ba trường tìm kiếm, nút tìm, 8 điểm đến và 4 chủ đề.",Pass,12 thẻ điều hướng. Có ngày và nút tìm ✓. Thiếu nhãn 0.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-01.png,Bổ sung · UI-extended.ts
+2. Đọc tiêu đề, thanh tìm kiếm và đếm thẻ.",1440 × 900,"Thấy Cyberbnb, Belong anywhere, ba trường tìm kiếm, nút tìm, 8 điểm đến và 4 chủ đề.",Pass,12 thẻ điều hướng. Có ngày và nút tìm ✓. Thiếu nhãn 0.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-01.png,home-ui.spec.ts · dòng 3
 HOME-02,Mở và thu menu tài khoản,Phiên khách · /,UI,"1. Bấm biểu tượng tài khoản.
 2. Xem hai lựa chọn.
-3. Bấm lại biểu tượng.",Khách chưa đăng nhập,"Menu có Đăng nhập và Đăng ký, đóng sau lần bấm thứ hai.",Pass,Hiện đủ hai mục ✓. Thu menu ✓.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-02.png,Bổ sung · UI-extended.ts
+3. Bấm lại biểu tượng.",Khách chưa đăng nhập,"Menu có Đăng nhập và Đăng ký, đóng sau lần bấm thứ hai.",Pass,Hiện đủ hai mục Đăng nhập và Đăng ký. Menu đã đóng sau lần bấm thứ hai.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-02.png,home-ui.spec.ts · dòng 26
 HOME-03,Kiểm tra cấu trúc chân trang và liên kết,Phiên khách · /,UI,"1. Cuộn cuối trang.
 2. Đếm nhóm và liên kết CyberSoft.
-3. Đọc địa chỉ liên kết.","4 nhóm, 27 liên kết","Bốn tiêu đề hiển thị, 27 liên kết có đích HTTPS của CyberSoft.",Pass,"4 nhóm, 27 liên kết đến cybersoft.edu.vn. Chỉ kiểm tra đích khai báo.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-03.png,Bổ sung · UI-extended.ts · Đã kiểm tra lại.
+3. Đọc địa chỉ liên kết.","4 nhóm, 27 liên kết","Bốn tiêu đề hiển thị, 27 liên kết có đích HTTPS của CyberSoft.",Pass,"4 nhóm, 27 liên kết đến cybersoft.edu.vn. Chỉ kiểm tra đích khai báo.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,HOME-03.png,home-ui.spec.ts · dòng 83
 MOB-01,Chiều rộng trang chủ trên di động,Phiên khách · /,UI,"1. Mở trang ở 390 × 844.
 2. Đo chiều rộng trang.
-3. Kiểm tra vị trí ngang của thành phần chính.",Kính lúp,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 249–261 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-01.png,Bổ sung · UI-extended.ts
+3. Kiểm tra vị trí ngang của thành phần chính.",Kính lúp,Trang không tràn ngang. Thành phần chính nằm trọn trong chiều rộng màn hình.,Pass,Trang 390 px trên màn 390 px. Phạm vi ngang 249–261 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 390×844,,MOB-01.png,responsive-ui.spec.ts · dòng 7
 NAV-01,Trở về trang chủ từ danh sách,Phiên khách · /rooms/ho-chi-minh,Navigation,"1. Bấm Home.
 2. Mở lại danh sách.
 3. Bấm logo CyberSoft.","Home, CyberSoft",Mỗi liên kết về / và hiển thị Cyberbnb.,Pass,"Home → / Cyberbnb
-CyberSoft → / Cyberbnb",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-01.png,Bổ sung · UI-extended.ts
+CyberSoft → / Cyberbnb",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-01.png,home-ui.spec.ts · dòng 42
 NAV-02,Đích của các liên kết giới thiệu,Phiên khách · /,Navigation,"1. Đọc href.
 2. Bấm từng mục.
 3. So sánh URL, tiêu đề và vị trí trang.","About, Services, Pricing, Contact",Mỗi mục đưa tới phần hoặc trang tương ứng. Cần xác nhận phạm vi website demo.,Blocked,"About → / (y=0)
 Services → / (y=0)
-Pricing → /# (y=0)
-Contact → /# (y=0)
-Chưa có đặc tả đích đến.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-02.png,Bổ sung · UI-extended.ts · Cần xác nhận yêu cầu.
+Pricing → / (y=0)
+Contact → / (y=0)
+Chưa có đặc tả đích đến.",Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-02.png,home-ui.spec.ts · dòng 60 · Chờ tiêu chí
 NAV-03,Trở về đầu trang từ chân trang,Phiên khách · /,Navigation,"1. Cuộn đến cuối trang.
 2. Bấm mũi tên lên ở góc dưới phải.
-3. Đợi trang dừng cuộn.",1440 × 900,Về đầu trang và thấy Cyberbnb.,Pass,Vị trí cuộn từ 1060 px về 0 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-03.png,Bổ sung · UI-extended.ts
+3. Đợi trang dừng cuộn.",1440 × 900,Về đầu trang và thấy Cyberbnb.,Pass,Vị trí cuộn từ 1060 px về 0 px.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,NAV-03.png,home-ui.spec.ts · dòng 100
 SMK-01,Mở danh sách phòng Hồ Chí Minh,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Toàn bộ nhà.",Toàn bộ nhà → Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-01.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Toàn bộ nhà.",Toàn bộ nhà → Hồ Chí Minh,URL /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Pass,Đã đến /rooms/ho-chi-minh và có thẻ phòng tại Hồ Chí Minh.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-01.png,rooms.spec.ts · dòng 5
 SMK-02,Mở danh sách phòng Nha Trang,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Chỗ ở độc đáo.",Chỗ ở độc đáo → Nha Trang,URL /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Pass,Đã đến /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-02.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Chỗ ở độc đáo.",Chỗ ở độc đáo → Nha Trang,URL /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Pass,Đã đến /rooms/nha-trang và có thẻ phòng tại Nha Trang.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-02.png,rooms.spec.ts · dòng 5
 SMK-03,Mở danh sách phòng Đà Lạt,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Trang trại và thiên nhiên.",Trang trại và thiên nhiên → Đà Lạt,URL /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Pass,Đã đến /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-03.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Trang trại và thiên nhiên.",Trang trại và thiên nhiên → Đà Lạt,URL /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Pass,Đã đến /rooms/da-lat và có thẻ phòng tại Đà Lạt.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-03.png,rooms.spec.ts · dòng 5
 SMK-04,Mở danh sách phòng Đà Nẵng,Phiên khách,Smoke,"1. Mở trang chủ.
-2. Bấm Cho phép mang theo thú cưng.",Cho phép mang theo thú cưng → Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-04.png,rooms.spec.ts · dòng 5 · 98ac2b4
+2. Bấm Cho phép mang theo thú cưng.",Cho phép mang theo thú cưng → Đà Nẵng,URL /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Pass,Đã đến /rooms/da-nang và có thẻ phòng tại Đà Nẵng.,Chromium 159.0.8154.6 · Windows · vi-VN · UTC+7 · 1440×900,,SMK-04.png,rooms.spec.ts · dòng 5
