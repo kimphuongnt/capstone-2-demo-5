@@ -1,57 +1,330 @@
-# Demo 5 Cyberbnb · Playwright
+# Airbnb Demo 5 – UI Automation Testing
 
-Bộ test automation mới cho [Demo 5](https://demo5.cybersoft.edu.vn/), sử dụng TypeScript và Playwright Test. Phạm vi gồm điều hướng, tìm chỗ ở, chi tiết phòng, chuẩn bị đặt phòng và quy tắc của khu vực đặt phòng. Luồng tạo đặt phòng dùng phiên của tài khoản test do nhóm chuẩn bị. Hai chức năng đăng nhập và đăng ký thuộc phần việc của thành viên khác.
+**CyberSoft Capstone Project**
 
-## Chạy trên Windows với VS Code
+Automation Testing cho website Airbnb – Demo 5 (Cyberbnb), sử dụng **Playwright + TypeScript**.
 
-Cài Node.js 22 trở lên. Giải nén ZIP, mở thư mục `demo5-playwright` trong VS Code, rồi chạy trong terminal PowerShell.
+## 1. Project Overview
+
+Dự án xây dựng bộ kiểm thử tự động giao diện cho ứng dụng Airbnb Demo 5, nhằm kiểm tra các chức năng chính, hành vi người dùng và tính chính xác của các thao tác trên giao diện.
+
+**Application Under Test:** https://demo5.cybersoft.edu.vn/
+
+**Automation Framework:** Playwright Test
+
+**Programming Language:** TypeScript
+
+## 2. Project Objectives
+
+- Xây dựng Automation Framework theo Page Object Model (POM).
+- Tổ chức source code rõ ràng, dễ bảo trì và tái sử dụng.
+- Kiểm thử các luồng nghiệp vụ chính trên giao diện.
+- Áp dụng Data-Driven Testing.
+- Sử dụng Auto-waiting và locator phù hợp.
+- Tích hợp Logging và HTML Report.
+- Tự động lưu Screenshot và Trace khi test thất bại.
+
+## 3. Testing Scope
+
+### 3.1. UI Testing
+
+| Module             | Testing Scope                                          |
+| ------------------ | ------------------------------------------------------ |
+| Home               | Kiểm tra trang chủ, thành phần giao diện và điều hướng |
+| City / Destination | Kiểm tra các địa điểm và lối tắt                       |
+| Navigation         | Kiểm tra điều hướng giữa các trang                     |
+| Search             | Tìm kiếm chỗ ở theo địa điểm                           |
+| Room Detail        | Mở và kiểm tra thông tin phòng                         |
+| Booking            | Kiểm tra số khách, lịch nhận/trả phòng và số đêm       |
+| Validation         | Kiểm tra giới hạn số khách và yêu cầu đăng nhập        |
+
+### 3.2. Test Categories
+
+- Smoke Testing
+- Functional Testing
+- Happy Path Testing
+- Navigation Testing
+- Validation Testing
+- Boundary Testing
+- UI Testing
+- Responsive Testing
+
+### 3.3. Out of Scope
+
+- API Backend và API Automation.
+- CI/CD Pipeline.
+- Chức năng Login và Register do thành viên khác phụ trách.
+
+## 4. Technology Stack
+
+| Technology      | Purpose                 |
+| --------------- | ----------------------- |
+| Node.js         | Runtime Environment     |
+| TypeScript      | Programming Language    |
+| Playwright Test | UI Automation Framework |
+| Chromium        | Test Browser            |
+| JSON            | Test Data Management    |
+| HTML Reporter   | Test Execution Report   |
+| Git / GitHub    | Source Code Management  |
+
+## 5. Framework Architecture
+
+Dự án áp dụng Page Object Model (POM), Fixtures và Data-Driven Testing.
+
+| Component            | Responsibility                       |
+| -------------------- | ------------------------------------ |
+| pages/               | Page Objects, locators và UI actions |
+| fixtures/            | Khởi tạo và cung cấp Page Objects    |
+| tests/               | Test Scripts và assertions           |
+| data/                | Dữ liệu kiểm thử JSON                |
+| reporters/           | Logging từng bước thực thi           |
+| docs/                | Test Cases và tài liệu kiểm thử      |
+| playwright.config.ts | Cấu hình môi trường và báo cáo       |
+
+### Page Object Model
+
+Các Page Objects hiện tại:
+
+- HomePage.ts
+- RoomsPage.ts
+- RoomDetailPage.ts
+
+Mỗi Page Object quản lý locator và các thao tác tương ứng với trang.
+
+### Fixtures
+
+`fixtures/base-test.ts` mở rộng Playwright Test Fixture và cung cấp các Page Objects cho Test Scripts.
+
+### Data-Driven Testing
+
+Dữ liệu kiểm thử được quản lý tại:
+
+`data/cases.json`
+
+Test Scripts sử dụng dữ liệu này để chạy các kịch bản theo nhiều địa điểm và điều kiện khác nhau.
+
+## 6. Project Structure
+
+```text
+demo5-playwright/
+│
+├── data/
+│   └── cases.json
+│
+├── docs/
+│   ├── test-cases.csv
+│   └── test-execution/
+│       └── home-results.csv
+│
+├── fixtures/
+│   └── base-test.ts
+│
+├── pages/
+│   ├── HomePage.ts
+│   ├── RoomsPage.ts
+│   └── RoomDetailPage.ts
+│
+├── reporters/
+│   └── steps.ts
+│
+├── tests/
+│   ├── booking.spec.ts
+│   ├── booking-write.spec.ts
+│   └── rooms.spec.ts
+│
+├── playwright.config.ts
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+## 7. Installation & Execution
+
+### Requirements
+
+- Node.js 22 trở lên.
+- npm.
+- Visual Studio Code.
+- Git.
+
+### Install Dependencies
 
 ```powershell
 npm ci
+```
+
+### Install Playwright Browser
+
+```powershell
 npx playwright install chromium
+```
+
+### TypeScript Validation
+
+```powershell
 npm run typecheck
+```
+
+### Run All Tests
+
+```powershell
 npm test
+```
+
+### Run Smoke Tests
+
+```powershell
+npm test -- --grep "@smoke"
+```
+
+### Run a Specific Test
+
+```powershell
+npm test -- --grep "SRC-01" --headed
+```
+
+### Open Playwright UI Mode
+
+```powershell
+npm run test:ui
+```
+
+### Open HTML Report
+
+```powershell
 npm run report
 ```
 
-- `npm test -- --grep "@smoke"` chỉ chạy các test điều hướng nhanh.
-- `npm test -- --grep "SRC-01" --headed` chạy một case và hiện cửa sổ trình duyệt.
-- `npm run test:ui` mở UI Mode để xem từng bước, locator và ảnh chụp.
-- `Copy-Item .env.example .env` tạo cấu hình riêng nếu cần đổi URL, trình duyệt, headless, timeout hoặc số workers. Nếu đổi trình duyệt, chạy `npx playwright install` với tên trình duyệt tương ứng.
-- Log terminal và HTML report dùng cùng ID với bảng `docs/test-cases.csv`. Khi case fail, xem ảnh đính kèm trong báo cáo.
+## 8. Synchronization & Locator Strategy
 
-## Chạy BOOK-05 với phiên tài khoản test
+Dự án sử dụng Playwright Auto-waiting và các locator theo vai trò, nội dung hoặc cấu trúc phần tử phù hợp.
 
-Đây là case tạo một lượt đặt phòng trên Demo 5. Mặc định case được skip. Nếu nhóm có sẵn `storageState` từ phần đăng nhập, đặt file đó trong `playwright/.auth/`. Nếu cần tạo phiên trên máy bạn, mở Playwright Codegen rồi đăng nhập bằng tài khoản test trong cửa sổ trình duyệt, sau đó đóng cửa sổ để lưu phiên.
+Ví dụ:
 
-```powershell
-New-Item -ItemType Directory -Force playwright/.auth
-npx playwright codegen --save-storage=playwright/.auth/demo5.json https://demo5.cybersoft.edu.vn/
+```typescript
+await expect(detail.guestCount).toHaveText(/^2\s+khách$/i);
 ```
 
-Điền hai biến sau vào `.env`, sau đó chạy riêng case này.
+Không sử dụng hard-sleep để chờ giao diện trong các kịch bản trên.
 
-```dotenv
-BOOKING_STORAGE_STATE=playwright/.auth/demo5.json
-ENABLE_BOOKING_WRITE=true
-```
+## 9. Logging & Reporting
 
-```powershell
-npm test -- --grep "BOOK-05"
-```
+### Step Reporter
 
-Tắt `ENABLE_BOOKING_WRITE` sau khi chạy xong nếu lần chạy tiếp theo chỉ kiểm tra luồng khách. Giữ file phiên, .env và báo cáo của case đăng nhập riêng tư. Mẫu .gitignore đã bỏ qua thư mục phiên mặc định và báo cáo.
+File: `reporters/steps.ts`
 
-## Cấu trúc
+Ghi nhận:
 
-| Vị trí | Nội dung |
-|---|---|
-| `pages/` | Page Objects chứa locator và thao tác UI |
-| `fixtures/base-test.ts` | Cấp Page Objects cho test, dùng fixture Playwright để mở và đóng context riêng |
-| `tests/` | Kịch bản, assertions và các bước hiển thị trong báo cáo |
-| `data/cases.json` | Bộ dữ liệu bên ngoài dùng cho test tham số hóa |
-| `reporters/steps.ts` | In trạng thái và thời gian mỗi bước |
-| `playwright.config.ts` | URL, trình duyệt, timeout, workers, HTML report và screenshot khi fail |
-| `docs/test-cases.csv` | Bảng test case mới, có ID, dữ liệu, bước và kết quả mong đợi |
+- Tên Test Case.
+- Tên bước thực hiện.
+- Trạng thái bước.
+- Thời gian thực thi.
 
-Các assertion của Playwright tự chờ trạng thái mong đợi. Suite dùng dữ liệu công khai của Demo 5, gồm phòng mẫu số 1. Nếu lớp sửa hoặc xóa phòng này, cập nhật đường dẫn, tên và sức chứa trong `data/cases.json` cùng bảng test case. Có thể nhập CSV qua **File → Import** trong Google Sheets để lấy link nộp bài.
+### HTML Report
+
+Playwright HTML Reporter tổng hợp kết quả của các lần chạy test.
+
+### Screenshot & Trace
+
+Cấu hình hiện tại:
+
+- Screenshot: `only-on-failure`
+- Trace: `retain-on-failure`
+
+Các bằng chứng được lưu trong thư mục kết quả kiểm thử của Playwright.
+
+## 10. Test Documentation
+
+### Main Test Case
+
+`docs/test-cases.csv`
+
+Bảng Test Case chính thức gồm các thông tin:
+
+- Test Case ID
+- Title
+- Pre-Conditions
+- Category
+- Test Steps
+- Test Data
+- Expected Results
+- Execution Status
+- Actual Results
+- Test Environment
+- Bug Priority
+- Attachments
+- Notes
+
+### Home Execution Evidence
+
+`docs/test-execution/home-results.csv`
+
+Lưu kết quả khảo sát và kiểm thử thực tế của module Home, City, Navigation và Responsive Testing.
+
+Có thể mở CSV bằng Google Sheets thông qua:
+
+**File → Import → Upload**
+
+## 11. Test Execution Results
+
+Theo các báo cáo thực thi đã ghi nhận:
+
+**Playwright Automated Test Run**
+
+| Result  | Count |
+| ------- | ----: |
+| Passed  |    15 |
+| Failed  |     0 |
+| Skipped |     1 |
+| Total   |    16 |
+
+Execution time: 49.5 seconds.
+
+TypeScript typecheck completed without reported errors.
+
+**Home UI Testing**
+
+| Result  | Count |
+| ------- | ----: |
+| Passed  |    18 |
+| Blocked |     1 |
+| Total   |    19 |
+
+Lưu ý: Hai nguồn kết quả là các lần kiểm thử riêng biệt. Các Test Case ID trùng nhau được đối chiếu khi tổng hợp, không cộng trùng để tạo số liệu coverage.
+
+## 12. Booking Write Test
+
+Test Case BOOK-05 thực hiện tạo booking có ghi dữ liệu.
+
+Mặc định test được Skip để tránh tạo dữ liệu ngoài ý muốn.
+
+Chỉ chạy khi:
+
+- Có tài khoản test được nhóm cấp.
+- Có storageState hợp lệ.
+- Được phép tạo booking trên môi trường demo.
+
+Không commit `.env`, storageState hoặc thông tin tài khoản lên GitHub.
+
+## 13. Team Responsibility
+
+| Member      | Responsibility                                           |
+| ----------- | -------------------------------------------------------- |
+| Kim Phượng  | UI Automation Testing, UI Test Cases và tài liệu phần UI |
+| Anh Nguyên  | API Backend và API Automation                            |
+| Chánh Khang | Phần CI/CD và phối hợp tích hợp theo phân công nhóm      |
+
+Các phần việc của thành viên khác được quản lý và trình bày riêng.
+
+## 14. Conclusion
+
+Dự án tập trung xây dựng bộ UI Automation Framework bằng Playwright và TypeScript cho Airbnb Demo 5.
+
+Framework hướng đến khả năng tái sử dụng, dễ bảo trì, kiểm thử các luồng nghiệp vụ chính và cung cấp bằng chứng thực thi thông qua Logging và HTML Report.
+
+**Project:** Airbnb – Demo 5  
+**Course:** CyberSoft Capstone  
+**Automation:** Playwright + TypeScript
